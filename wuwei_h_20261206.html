@@ -1,0 +1,198 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>五维分析历史复盘 2026-12-06</title><style>
+  .portal-nav{background:linear-gradient(135deg,#0b2a4a,#1e4a7a);color:#fff;padding:0 16px;
+    position:sticky;top:0;z-index:99;display:flex;align-items:center;justify-content:center;gap:4px;flex-wrap:wrap;min-height:50px;
+    font-family:"Microsoft YaHei","PingFang SC",sans-serif;box-shadow:0 2px 10px rgba(11,42,74,.25);}
+  .portal-nav .bn{font-weight:700;margin-right:14px;font-size:15px;letter-spacing:.4px;}
+  .portal-nav a{color:#dbe7f5;text-decoration:none;padding:7px 15px;border-radius:8px;font-size:13px;font-weight:600;}
+  .portal-nav a:hover{background:rgba(255,255,255,.15);color:#fff;}
+  .portal-nav a.on{background:linear-gradient(135deg,#e53935,#d32f2f);color:#fff;}
+  @media(max-width:720px){.portal-nav{padding:6px 8px;gap:3px;min-height:auto;}
+    .portal-nav .bn{width:100%;margin-right:0;font-size:14px;}
+    .portal-nav a{padding:6px 10px;font-size:12.5px;}}
+
+*{box-sizing:border-box}
+body{font-family:"Microsoft YaHei","PingFang SC",sans-serif;margin:0;background:#eef1f6;color:#1f2937;line-height:1.6;}
+.container{max-width:1320px;margin:0 auto;padding:16px 18px 40px;}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:15px 18px;margin:13px 0;box-shadow:0 1px 3px rgba(16,42,84,.05);}
+h1{font-size:21px;margin:0 0 6px;color:#0b2a4a;}
+h2{font-size:16px;margin:0 0 10px;color:#0b2a4a;border-left:4px solid #e53935;padding-left:9px;}
+.sub{color:#6b7280;font-size:12.5px;margin:6px 0 10px;}
+.top{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-bottom:8px;font-size:12.5px;}
+select{font-size:13px;padding:5px 9px;border:1px solid #cbd5e1;border-radius:6px;background:#fff;color:#123a63;}
+.kpis{display:flex;gap:9px;flex-wrap:wrap;margin:8px 0 2px;}
+.kpi{flex:1;min-width:150px;border-radius:9px;padding:10px;text-align:center;color:#fff;background:linear-gradient(135deg,#0b2a4a,#1e4a7a);}
+.kpi.green{background:linear-gradient(135deg,#0e7c5a,#14b894);}
+.kpi.amber{background:linear-gradient(135deg,#a16207,#d99b16);}
+.kpi.grey{background:linear-gradient(135deg,#475569,#7b8aa0);}
+.kpi div{font-size:11.5px;opacity:.9;} .kpi b{font-size:20px;display:block;margin:2px 0;} .kpi small{font-size:11px;opacity:.85;display:block;}
+table{width:100%;border-collapse:collapse;font-size:12.5px;margin:6px 0;}
+th,td{border:1px solid #e5e9f0;padding:5px 7px;text-align:center;vertical-align:middle;}
+th{background:#f3f6fb;color:#123a63;font-weight:600;}
+td.l{text-align:left;} tbody tr:nth-child(even){background:#fafbfd;}
+.ok{color:#0e7c5a;font-weight:700;} .no{color:#b91c1c;font-weight:700;} .wait{color:#94a3b8;}
+.tag{display:inline-block;border-radius:5px;padding:1px 7px;font-size:11px;font-weight:700;border:1px solid transparent;}
+.tag.go{background:#e8f7f0;border-color:#8fd3b6;color:#0e7c5a;}
+.tag.cov{background:#fff5e6;border-color:#f0c674;color:#8a5a00;}
+.tag.drop{background:#f1f5f9;border-color:#d6dde7;color:#64748b;}
+.tag.todo{background:#f8fafc;border-color:#e2e8f0;color:#94a3b8;}
+.notice{background:#fff8e6;border:1px solid #f0c674;border-radius:8px;padding:9px 12px;font-size:12.5px;color:#7c4a03;margin:8px 0;}
+.scroll{overflow-x:auto;}
+.arc a{color:#1d4ed8;text-decoration:none;font-weight:600;} .arc a:hover{text-decoration:underline;}
+.arc tr.cur{background:#eef6ff !important;} .arc tr.cur td{font-weight:700;}
+.arc tr.tot{background:#f1f5f9 !important;} .arc tr.tot td{font-weight:700;color:#0b2a4a;}
+details.src{margin:9px 0;border:1px solid #e2e8f0;border-radius:8px;background:#fbfcfe;overflow:hidden;}
+details.src>summary{cursor:pointer;padding:9px 12px;font-size:13px;font-weight:600;color:#123a63;list-style:none;}
+details.src>summary::-webkit-details-marker{display:none;}
+details.src>summary:before{content:"▸ ";color:#e53935;font-weight:700;}
+details.src[open]>summary:before{content:"▾ ";}
+details.src>summary:hover{background:#f3f6fb;}
+details.src .hd{float:right;font-weight:400;color:#6b7280;font-size:12px;}
+details.src iframe{width:100%;height:1100px;border:0;border-top:1px solid #e2e8f0;background:#fff;display:block;}
+@media(max-width:700px){table{font-size:11px;} th,td{padding:3px 4px;} .container{padding:10px 7px 28px;} .kpi{min-width:112px;}
+  details.src iframe{height:760px;}}
+</style></head><body>
+<a href="ma.html" class="">逐场分析</a><a href="wuwei.html" class="">五维分析</a><a href="wuwei_history.html" class="on">五维历史</a><a href="jc_daily.html" class="">分析日报</a><a href="daily_today.html" class="">今日预测</a><a href="bd.html" class="">北单</a><a href="bd_history.html" class="">北单历史</a><a href="sfc.html" class="">传统足彩</a><a href="sfc_daily.html" class="">足彩日报</a><a href="daily.html" class="">日报</a><a href="weekly.html" class="">周报</a>
+<div class="container">
+<h1>五维分析 · 历史记录</h1>
+<div class="sub">本页两份东西都在：<b>①历史记录归档</b>（哪天有记录、记录了多少场，一行一天，可点进当天）　<b>②原始报告全文</b>（当天报告原样嵌入，一句没改，在页面底部折叠区）。中间那张逐场复盘表才是「总结」，它只是方便核命中，不代表记录本身。</div>
+<div class="sub">逐场看<b>当时</b>的主选/第二腿/定性，再对真实比分核命中。定性取报告原文、不用现行代码重算，避免复盘被后来的规则改动污染。</div>
+<div class="sub">本页数据：报告生成于 <b>归档 2026-12-06 13:02</b>　｜　覆盖场次 <b>快照（首次生成时点）</b></div>
+<div class="top"><label>选择日期：</label><select onchange="if(this.value)location.href=this.value"><option value="wuwei_h_20261115.html">2026-11-15</option><option value="wuwei_h_20261116.html">2026-11-16</option><option value="wuwei_h_20261117.html">2026-11-17</option><option value="wuwei_h_20261118.html">2026-11-18</option><option value="wuwei_h_20261119.html">2026-11-19</option><option value="wuwei_h_20261120.html">2026-11-20</option><option value="wuwei_h_20261121.html">2026-11-21</option><option value="wuwei_h_20261122.html">2026-11-22</option><option value="wuwei_h_20261123.html">2026-11-23</option><option value="wuwei_h_20261124.html">2026-11-24</option><option value="wuwei_h_20261125.html">2026-11-25</option><option value="wuwei_h_20261126.html">2026-11-26</option><option value="wuwei_h_20261127.html">2026-11-27</option><option value="wuwei_h_20261128.html">2026-11-28</option><option value="wuwei_h_20261129.html">2026-11-29</option><option value="wuwei_h_20261130.html">2026-11-30</option><option value="wuwei_h_20261201.html">2026-12-01</option><option value="wuwei_h_20261202.html">2026-12-02</option><option value="wuwei_h_20261203.html">2026-12-03</option><option value="wuwei_h_20261204.html">2026-12-04</option><option value="wuwei_h_20261205.html">2026-12-05</option><option value="wuwei_h_20261206.html" selected>2026-12-06</option></select>
+<a href="wuwei.html">→ 当日最新五维</a>　<a href="ma.html">→ 逐场分析</a></div>
+<div class="kpis">
+<div class="kpi"><div>当日场次</div><b>20</b><small>已结算 20</small></div>
+<div class="kpi green"><div>可出手</div><b>0 场</b><small>暂无可结算</small></div>
+<div class="kpi amber"><div>只做覆盖</div><b>16 场</b></div>
+<div class="kpi grey"><div>放弃</div><b>4 场</b></div>
+</div>
+<div class="card arc"><h2>历史记录归档 · 共 22 天（一行一天，不是总结）</h2>
+<div class="sub">这些是<b>每一天真实留下的记录</b>：「逐场五维」＝当天报告里写了几场（真记录数）、「三路表」＝①表里还挂着未开赛的几场、已结算几场、当天判了什么定性、第二天核出来的命中。想看当天我到底怎么写的原文，点「完整原文」直接开当天那份报告，或到本页底部折叠区里就地读。</div>
+<div class="scroll"><table><thead><tr><th>日期</th><th>逐场五维</th><th>三路表</th><th>已结算</th><th>可出手 / 覆盖 / 放弃</th><th>第一腿命中</th><th>任一腿命中</th><th>当天复盘</th><th>完整原文</th></tr></thead><tbody>
+<tr><td>2026-11-15</td><td><b>18</b></td><td>0</td><td>0</td><td>0 / 0 / 0</td><td><span class="wait">—</span></td><td><span class="wait">—</span></td><td><a href="wuwei_h_20261115.html">打开</a></td><td><a href="wuwei_20261115.html" target="_blank">完整原文</a></td></tr>
+<tr><td>2026-11-16</td><td><b>6</b></td><td>2</td><td>2</td><td>1 / 1 / 0</td><td>2/2 <span class="ok">100.0%</span></td><td>2/2 <span class="ok">100.0%</span></td><td><a href="wuwei_h_20261116.html">打开</a></td><td><a href="wuwei_20261116.html" target="_blank">完整原文</a></td></tr>
+<tr><td>2026-11-17</td><td><b>16</b></td><td>7</td><td>7</td><td>2 / 4 / 1</td><td>4/7 <span class="no">57.1%</span></td><td>7/7 <span class="ok">100.0%</span></td><td><a href="wuwei_h_20261117.html">打开</a></td><td><a href="wuwei_20261117.html" target="_blank">完整原文</a></td></tr>
+<tr><td>2026-11-18</td><td><b>11</b></td><td>4</td><td>4</td><td>1 / 2 / 1</td><td>3/4 <span class="ok">75.0%</span></td><td>4/4 <span class="ok">100.0%</span></td><td><a href="wuwei_h_20261118.html">打开</a></td><td><a href="wuwei_20261118.html" target="_blank">完整原文</a></td></tr>
+<tr><td>2026-11-19</td><td><b>8</b></td><td>4</td><td>4</td><td>1 / 3 / 0</td><td>0/4 <span class="no">0.0%</span></td><td>1/4 <span class="no">25.0%</span></td><td><a href="wuwei_h_20261119.html">打开</a></td><td><a href="wuwei_20261119.html" target="_blank">完整原文</a></td></tr>
+<tr><td>2026-11-20</td><td><b>28</b></td><td>21</td><td>21</td><td>1 / 14 / 6</td><td>12/21 <span class="no">57.1%</span></td><td>14/21 <span class="mid">66.7%</span></td><td><a href="wuwei_h_20261120.html">打开</a></td><td><a href="wuwei_20261120.html" target="_blank">完整原文</a></td></tr>
+<tr><td>2026-11-21</td><td><b>38</b></td><td>27</td><td>27</td><td>1 / 21 / 5</td><td>16/27 <span class="no">59.3%</span></td><td>22/27 <span class="ok">81.5%</span></td><td><a href="wuwei_h_20261121.html">打开</a></td><td><a href="wuwei_20261121.html" target="_blank">完整原文</a></td></tr>
+<tr><td>2026-11-22</td><td><b>23</b></td><td>9</td><td>9</td><td>0 / 7 / 2</td><td>5/9 <span class="no">55.6%</span></td><td>9/9 <span class="ok">100.0%</span></td><td><a href="wuwei_h_20261122.html">打开</a></td><td><a href="wuwei_20261122.html" target="_blank">完整原文</a></td></tr>
+<tr><td>2026-11-23</td><td><b>15</b></td><td>8</td><td>8</td><td>0 / 6 / 2</td><td>3/8 <span class="no">37.5%</span></td><td>6/8 <span class="ok">75.0%</span></td><td><a href="wuwei_h_20261123.html">打开</a></td><td><a href="wuwei_20261123.html" target="_blank">完整原文</a></td></tr>
+<tr><td>2026-11-24</td><td><b>21</b></td><td>13</td><td>13</td><td>1 / 7 / 5</td><td>9/12 <span class="ok">75.0%</span></td><td>10/12 <span class="ok">83.3%</span></td><td><a href="wuwei_h_20261124.html">打开</a></td><td><a href="wuwei_20261124.html" target="_blank">完整原文</a></td></tr>
+<tr><td>2026-11-25</td><td><b>19</b></td><td>11</td><td>11</td><td>0 / 5 / 6</td><td>6/9 <span class="mid">66.7%</span></td><td>7/9 <span class="ok">77.8%</span></td><td><a href="wuwei_h_20261125.html">打开</a></td><td><a href="wuwei_20261125.html" target="_blank">完整原文</a></td></tr>
+<tr><td>2026-11-26</td><td><b>21</b></td><td>12</td><td>12</td><td>1 / 6 / 5</td><td>8/10 <span class="ok">80.0%</span></td><td>9/10 <span class="ok">90.0%</span></td><td><a href="wuwei_h_20261126.html">打开</a></td><td><a href="wuwei_20261126.html" target="_blank">完整原文</a></td></tr>
+<tr><td>2026-11-27</td><td><b>33</b></td><td>22</td><td>21</td><td>2 / 7 / 13</td><td>10/21 <span class="no">47.6%</span></td><td>11/21 <span class="no">52.4%</span></td><td><a href="wuwei_h_20261127.html">打开</a></td><td><a href="wuwei_20261127.html" target="_blank">完整原文</a></td></tr>
+<tr><td>2026-11-28</td><td><b>48</b></td><td>37</td><td>37</td><td>4 / 18 / 15</td><td>18/35 <span class="no">51.4%</span></td><td>25/35 <span class="mid">71.4%</span></td><td><a href="wuwei_h_20261128.html">打开</a></td><td><a href="wuwei_20261128.html" target="_blank">完整原文</a></td></tr>
+<tr><td>2026-11-29</td><td><b>32</b></td><td>21</td><td>21</td><td>2 / 15 / 4</td><td>9/20 <span class="no">45.0%</span></td><td>14/20 <span class="mid">70.0%</span></td><td><a href="wuwei_h_20261129.html">打开</a></td><td><a href="wuwei_20261129.html" target="_blank">完整原文</a></td></tr>
+<tr><td>2026-11-30</td><td><b>14</b></td><td>6</td><td>6</td><td>0 / 0 / 0</td><td><span class="wait">—</span></td><td><span class="wait">—</span></td><td><a href="wuwei_h_20261130.html">打开</a></td><td><a href="wuwei_20261130.html" target="_blank">完整原文</a></td></tr>
+<tr><td>2026-12-01</td><td><b>14</b></td><td>8</td><td>8</td><td>0 / 5 / 3</td><td>4/8 <span class="no">50.0%</span></td><td>5/8 <span class="mid">62.5%</span></td><td><a href="wuwei_h_20261201.html">打开</a></td><td><a href="wuwei_20261201.html" target="_blank">完整原文</a></td></tr>
+<tr><td>2026-12-02</td><td><b>15</b></td><td>11</td><td>11</td><td>0 / 8 / 3</td><td>7/11 <span class="mid">63.6%</span></td><td>10/11 <span class="ok">90.9%</span></td><td><a href="wuwei_h_20261202.html">打开</a></td><td><a href="wuwei_20261202.html" target="_blank">完整原文</a></td></tr>
+<tr><td>2026-12-03</td><td><b>14</b></td><td>4</td><td>4</td><td>0 / 3 / 1</td><td>1/3 <span class="no">33.3%</span></td><td>3/3 <span class="ok">100.0%</span></td><td><a href="wuwei_h_20261203.html">打开</a></td><td><a href="wuwei_20261203.html" target="_blank">完整原文</a></td></tr>
+<tr><td>2026-12-04</td><td><b>23</b></td><td>20</td><td>20</td><td>1 / 14 / 5</td><td>6/20 <span class="no">30.0%</span></td><td>10/20 <span class="no">50.0%</span></td><td><a href="wuwei_h_20261204.html">打开</a></td><td><a href="wuwei_20261204.html" target="_blank">完整原文</a></td></tr>
+<tr><td>2026-12-05</td><td><b>47</b></td><td>35</td><td>35</td><td>3 / 23 / 9</td><td>11/34 <span class="no">32.4%</span></td><td>20/34 <span class="no">58.8%</span></td><td><a href="wuwei_h_20261205.html">打开</a></td><td><a href="wuwei_20261205.html" target="_blank">完整原文</a></td></tr>
+<tr class="cur"><td>2026-12-06</td><td><b>29</b></td><td>20</td><td>20</td><td>0 / 16 / 4</td><td>8/20 <span class="no">40.0%</span></td><td>13/20 <span class="mid">65.0%</span></td><td><a href="wuwei_h_20261206.html">打开</a></td><td><a href="wuwei_20261206.html" target="_blank">完整原文</a></td></tr>
+<tr class="tot"><td>合计 22 天</td><td>493</td><td>302</td><td>301</td><td>21 / 185 / 90</td><td>142/285 <span class="no">49.8%</span></td><td>202/285 <span class="mid">70.9%</span></td><td colspan="2" class="wait">—</td></tr>
+</tbody></table></div></div>
+<div class="card"><h2>逐场复盘（总结表，非记录原文）</h2><div class="scroll"><table>
+<thead><tr><th>场次</th><th>开赛</th><th>对局</th><th>当时主选</th><th>第二腿</th><th>当时定性</th><th>实际比分</th><th>第一腿</th><th>任一腿</th></tr></thead><tbody>
+<tr><td>周日003</td><td>14:00</td><td class="l">悉尼FC vs 墨尔本胜利</td><td>主胜</td><td>平局</td><td><span class="tag cov">只做覆盖</span></td><td>2:2</td><td><span class="no">✗</span></td><td><span class="ok">✓</span></td></tr>
+<tr><td>周日004</td><td>15:00</td><td class="l">町田泽维亚 vs 冈山绿雉</td><td>主胜</td><td>—（单选）</td><td><span class="tag cov">只做覆盖</span></td><td>1:1</td><td><span class="no">✗</span></td><td><span class="no">✗</span></td></tr>
+<tr><td>周日005</td><td>19:15</td><td class="l">海伦芬 vs 坎布尔</td><td>主胜</td><td>—（单选）</td><td><span class="tag drop">放弃</span></td><td>2:1</td><td><span class="ok">✓</span></td><td><span class="ok">✓</span></td></tr>
+<tr><td>周日006</td><td>19:30</td><td class="l">热那亚 vs 都灵</td><td>主胜</td><td>平局</td><td><span class="tag cov">只做覆盖</span></td><td>2:2</td><td><span class="no">✗</span></td><td><span class="ok">✓</span></td></tr>
+<tr><td>周日007</td><td>20:00</td><td class="l">伯恩利 vs 普雷斯顿</td><td>主胜</td><td>平局</td><td><span class="tag cov">只做覆盖</span></td><td>1:1</td><td><span class="no">✗</span></td><td><span class="ok">✓</span></td></tr>
+<tr><td>周日008</td><td>21:00</td><td class="l">奥萨苏纳 vs 埃尔切</td><td>主胜</td><td>平局</td><td><span class="tag cov">只做覆盖</span></td><td>2:0</td><td><span class="ok">✓</span></td><td><span class="ok">✓</span></td></tr>
+<tr><td>周日009</td><td>21:30</td><td class="l">前进之鹰 vs 特温特</td><td>客胜</td><td>—（单选）</td><td><span class="tag drop">放弃</span></td><td>3:2</td><td><span class="no">✗</span></td><td><span class="no">✗</span></td></tr>
+<tr><td>周日010</td><td>22:00</td><td class="l">埃弗顿 vs 富勒姆</td><td>主胜</td><td>客胜</td><td><span class="tag cov">只做覆盖</span></td><td>2:2</td><td><span class="no">✗</span></td><td><span class="no">✗</span></td></tr>
+<tr><td>周日011</td><td>22:00</td><td class="l">纽卡斯尔联 vs 桑德兰</td><td>主胜</td><td>平局</td><td><span class="tag cov">只做覆盖</span></td><td>0:1</td><td><span class="no">✗</span></td><td><span class="no">✗</span></td></tr>
+<tr><td>周日012</td><td>22:00</td><td class="l">拉齐奥 vs 亚特兰大</td><td>主胜</td><td>客胜</td><td><span class="tag cov">只做覆盖</span></td><td>2:2</td><td><span class="no">✗</span></td><td><span class="no">✗</span></td></tr>
+<tr><td>周日013</td><td>22:00</td><td class="l">特鲁瓦 vs 里昂</td><td>客胜</td><td>平局</td><td><span class="tag cov">只做覆盖</span></td><td>1:2</td><td><span class="ok">✓</span></td><td><span class="ok">✓</span></td></tr>
+<tr><td>周日014</td><td>22:30</td><td class="l">沙尔克04 vs 多特蒙德</td><td>客胜</td><td>—（单选）</td><td><span class="tag cov">只做覆盖</span></td><td>0:1</td><td><span class="ok">✓</span></td><td><span class="ok">✓</span></td></tr>
+<tr><td>周日015</td><td>23:30</td><td class="l">阿马多拉 vs 吉维森特</td><td>客胜</td><td>平局</td><td><span class="tag cov">只做覆盖</span></td><td>1:0</td><td><span class="no">✗</span></td><td><span class="no">✗</span></td></tr>
+<tr><td>周日016</td><td>00:30</td><td class="l">托特纳姆热刺 vs 阿森纳</td><td>客胜</td><td>平局</td><td><span class="tag cov">只做覆盖</span></td><td>1:1</td><td><span class="no">✗</span></td><td><span class="ok">✓</span></td></tr>
+<tr><td>周日017</td><td>00:30</td><td class="l">埃尔沃斯堡 vs 斯图加特</td><td>客胜</td><td>主胜</td><td><span class="tag cov">只做覆盖</span></td><td>5:2</td><td><span class="no">✗</span></td><td><span class="ok">✓</span></td></tr>
+<tr><td>周日018</td><td>01:00</td><td class="l">尤文图斯 vs 乌迪内斯</td><td>主胜</td><td>—（单选）</td><td><span class="tag cov">只做覆盖</span></td><td>4:0</td><td><span class="ok">✓</span></td><td><span class="ok">✓</span></td></tr>
+<tr><td>周日019</td><td>03:00</td><td class="l">格雷米奥 vs 帕尔梅拉斯</td><td>客胜</td><td>—（单选）</td><td><span class="tag drop">放弃</span></td><td>1:2</td><td><span class="ok">✓</span></td><td><span class="ok">✓</span></td></tr>
+<tr><td>周日020</td><td>03:45</td><td class="l">AC米兰 vs 帕尔马</td><td>主胜</td><td>—（单选）</td><td><span class="tag cov">只做覆盖</span></td><td>1:0</td><td><span class="ok">✓</span></td><td><span class="ok">✓</span></td></tr>
+<tr><td>周日021</td><td>03:45</td><td class="l">马赛 vs 尼斯</td><td>主胜</td><td>平局</td><td><span class="tag cov">只做覆盖</span></td><td>1:0</td><td><span class="ok">✓</span></td><td><span class="ok">✓</span></td></tr>
+<tr><td>周日022</td><td>04:00</td><td class="l">马德里竞技 vs 皇家贝蒂斯</td><td>主胜</td><td>—（单选）</td><td><span class="tag drop">放弃</span></td><td>5:6</td><td><span class="no">✗</span></td><td><span class="no">✗</span></td></tr>
+</tbody></table></div></div>
+<div class="card"><h2>按当时定性分组 · 命中统计（只算已结算）</h2>
+<div class="scroll"><table><thead><tr><th rowspan="2">当时定性</th><th colspan="6">第一腿（每场 1 注）</th><th colspan="6">任一腿（双选 2 注 / 单选 1 注）</th></tr><tr><th>命中(分子/分母)</th><th>命中率</th><th>中奖均赔</th><th>打平线</th><th>超额</th><th>实盘回报</th><th>命中(分子/分母)</th><th>命中率</th><th>中奖均赔</th><th>打平线</th><th>超额</th><th>实盘回报</th></tr></thead><tbody>
+<tr><td class="l">可出手</td><td colspan="12" class="wait">无已结算场次</td></tr>
+<tr><td class="l"><span class="tag cov">只做覆盖</span></td><td>6/16</td><td><b>37.5%</b></td><td>1.54</td><td>2.67</td><td>-113.2pp</td><td>-42.4%</td><td>11/16</td><td><b>68.8%</b></td><td>2.36</td><td>1.45</td><td>+90.3pp</td><td>-7.4%</td></tr>
+<tr><td class="l"><span class="tag drop">放弃</span></td><td>2/4</td><td><b>50.0%</b></td><td>1.46</td><td>2.00</td><td>-54.0pp</td><td>-27.0%</td><td>2/4</td><td><b>50.0%</b></td><td>1.46</td><td>2.00</td><td>-54.0pp</td><td>-27.0%</td></tr>
+</tbody></table></div>
+<div class="sub">口径说明：命中率优先、回报只作附注，不作否决理由（铁律 61/71/72）。打平线＝1÷命中率；超额＝中奖均赔−打平线；未开赛场次不计入任何分母。中奖均赔只取<b>命中场次</b>的实际赔率，拿全部场次算会得出假正超额。</div>
+</div>
+<div class="notice"><b>怎么读这张表 / 两条必须知道的口径</b><br>① <b>规则分界（2026-11-20 19:56）</b>：当天起「可出手」判定新增<b>三路 adj 顶选 40~45% 闸门</b>（该档 246 场任一腿 80.1%），比旧判定明显收紧。所以 <b>11-15~11-19 是旧判定</b>、<b>11-20 及以后是新判定</b>，跨这条线比较"可出手"数量会看到断层，属规则变化、不是数据错误。<br>② <b>11-20 当天 12:40 的原始报告已被覆盖</b>：该份在 11-20 21:24 用新判定重跑过（原始版当日判 8 场可出手，文件已不可恢复），本页该日显示的是 21:24 版本、覆盖 11-20~11-21 场次。<br>③「第一腿」＝只买主选一个方向；「任一腿」＝主选＋第二腿都算中；未开赛场次显示「未开赛」，不进任何分母。<br>④ <b>要记录本身、不要总结</b>：往下翻到「原始报告全文」，那是当天报告的原始页面，原样嵌入。</div>
+<div class="card"><h2>原始报告全文 · 一天一份，点开即读</h2>
+<div class="sub">这里嵌的是当天那份报告的<b>原始页面本体</b>，一行没删、一句没改，不是总结也不是重算版。默认收起（不收再乘 21 份，手机扛不住），点标题展开当天全文；要单独一页看就点「新窗口」。</div>
+<details class="src"><summary>2026-11-15　<span class="hd">逐场五维 18 场 · 可出手 0 · 已结算 0 ｜ <a href="wuwei_20261115.html" target="_blank">新窗口</a></span></summary>
+<iframe src="wuwei_20261115.html" loading="lazy" title="五维分析原文 2026-11-15"></iframe>
+</details>
+<details class="src"><summary>2026-11-16　<span class="hd">逐场五维 6 场 · 可出手 1 · 已结算 2 ｜ <a href="wuwei_20261116.html" target="_blank">新窗口</a></span></summary>
+<iframe src="wuwei_20261116.html" loading="lazy" title="五维分析原文 2026-11-16"></iframe>
+</details>
+<details class="src"><summary>2026-11-17　<span class="hd">逐场五维 16 场 · 可出手 2 · 已结算 7 ｜ <a href="wuwei_20261117.html" target="_blank">新窗口</a></span></summary>
+<iframe src="wuwei_20261117.html" loading="lazy" title="五维分析原文 2026-11-17"></iframe>
+</details>
+<details class="src"><summary>2026-11-18　<span class="hd">逐场五维 11 场 · 可出手 1 · 已结算 4 ｜ <a href="wuwei_20261118.html" target="_blank">新窗口</a></span></summary>
+<iframe src="wuwei_20261118.html" loading="lazy" title="五维分析原文 2026-11-18"></iframe>
+</details>
+<details class="src"><summary>2026-11-19　<span class="hd">逐场五维 8 场 · 可出手 1 · 已结算 4 ｜ <a href="wuwei_20261119.html" target="_blank">新窗口</a></span></summary>
+<iframe src="wuwei_20261119.html" loading="lazy" title="五维分析原文 2026-11-19"></iframe>
+</details>
+<details class="src"><summary>2026-11-20　<span class="hd">逐场五维 28 场 · 可出手 1 · 已结算 21 ｜ <a href="wuwei_20261120.html" target="_blank">新窗口</a></span></summary>
+<iframe src="wuwei_20261120.html" loading="lazy" title="五维分析原文 2026-11-20"></iframe>
+</details>
+<details class="src"><summary>2026-11-21　<span class="hd">逐场五维 38 场 · 可出手 1 · 已结算 27 ｜ <a href="wuwei_20261121.html" target="_blank">新窗口</a></span></summary>
+<iframe src="wuwei_20261121.html" loading="lazy" title="五维分析原文 2026-11-21"></iframe>
+</details>
+<details class="src"><summary>2026-11-22　<span class="hd">逐场五维 23 场 · 可出手 0 · 已结算 9 ｜ <a href="wuwei_20261122.html" target="_blank">新窗口</a></span></summary>
+<iframe src="wuwei_20261122.html" loading="lazy" title="五维分析原文 2026-11-22"></iframe>
+</details>
+<details class="src"><summary>2026-11-23　<span class="hd">逐场五维 15 场 · 可出手 0 · 已结算 8 ｜ <a href="wuwei_20261123.html" target="_blank">新窗口</a></span></summary>
+<iframe src="wuwei_20261123.html" loading="lazy" title="五维分析原文 2026-11-23"></iframe>
+</details>
+<details class="src"><summary>2026-11-24　<span class="hd">逐场五维 21 场 · 可出手 1 · 已结算 13 ｜ <a href="wuwei_20261124.html" target="_blank">新窗口</a></span></summary>
+<iframe src="wuwei_20261124.html" loading="lazy" title="五维分析原文 2026-11-24"></iframe>
+</details>
+<details class="src"><summary>2026-11-25　<span class="hd">逐场五维 19 场 · 可出手 0 · 已结算 11 ｜ <a href="wuwei_20261125.html" target="_blank">新窗口</a></span></summary>
+<iframe src="wuwei_20261125.html" loading="lazy" title="五维分析原文 2026-11-25"></iframe>
+</details>
+<details class="src"><summary>2026-11-26　<span class="hd">逐场五维 21 场 · 可出手 1 · 已结算 12 ｜ <a href="wuwei_20261126.html" target="_blank">新窗口</a></span></summary>
+<iframe src="wuwei_20261126.html" loading="lazy" title="五维分析原文 2026-11-26"></iframe>
+</details>
+<details class="src"><summary>2026-11-27　<span class="hd">逐场五维 33 场 · 可出手 2 · 已结算 21 ｜ <a href="wuwei_20261127.html" target="_blank">新窗口</a></span></summary>
+<iframe src="wuwei_20261127.html" loading="lazy" title="五维分析原文 2026-11-27"></iframe>
+</details>
+<details class="src"><summary>2026-11-28　<span class="hd">逐场五维 48 场 · 可出手 4 · 已结算 37 ｜ <a href="wuwei_20261128.html" target="_blank">新窗口</a></span></summary>
+<iframe src="wuwei_20261128.html" loading="lazy" title="五维分析原文 2026-11-28"></iframe>
+</details>
+<details class="src"><summary>2026-11-29　<span class="hd">逐场五维 32 场 · 可出手 2 · 已结算 21 ｜ <a href="wuwei_20261129.html" target="_blank">新窗口</a></span></summary>
+<iframe src="wuwei_20261129.html" loading="lazy" title="五维分析原文 2026-11-29"></iframe>
+</details>
+<details class="src"><summary>2026-11-30　<span class="hd">逐场五维 14 场 · 可出手 0 · 已结算 6 ｜ <a href="wuwei_20261130.html" target="_blank">新窗口</a></span></summary>
+<iframe src="wuwei_20261130.html" loading="lazy" title="五维分析原文 2026-11-30"></iframe>
+</details>
+<details class="src"><summary>2026-12-01　<span class="hd">逐场五维 14 场 · 可出手 0 · 已结算 8 ｜ <a href="wuwei_20261201.html" target="_blank">新窗口</a></span></summary>
+<iframe src="wuwei_20261201.html" loading="lazy" title="五维分析原文 2026-12-01"></iframe>
+</details>
+<details class="src"><summary>2026-12-02　<span class="hd">逐场五维 15 场 · 可出手 0 · 已结算 11 ｜ <a href="wuwei_20261202.html" target="_blank">新窗口</a></span></summary>
+<iframe src="wuwei_20261202.html" loading="lazy" title="五维分析原文 2026-12-02"></iframe>
+</details>
+<details class="src"><summary>2026-12-03　<span class="hd">逐场五维 14 场 · 可出手 0 · 已结算 4 ｜ <a href="wuwei_20261203.html" target="_blank">新窗口</a></span></summary>
+<iframe src="wuwei_20261203.html" loading="lazy" title="五维分析原文 2026-12-03"></iframe>
+</details>
+<details class="src"><summary>2026-12-04　<span class="hd">逐场五维 23 场 · 可出手 1 · 已结算 20 ｜ <a href="wuwei_20261204.html" target="_blank">新窗口</a></span></summary>
+<iframe src="wuwei_20261204.html" loading="lazy" title="五维分析原文 2026-12-04"></iframe>
+</details>
+<details class="src"><summary>2026-12-05　<span class="hd">逐场五维 47 场 · 可出手 3 · 已结算 35 ｜ <a href="wuwei_20261205.html" target="_blank">新窗口</a></span></summary>
+<iframe src="wuwei_20261205.html" loading="lazy" title="五维分析原文 2026-12-05"></iframe>
+</details>
+<details class="src" open><summary>2026-12-06　<span class="hd">逐场五维 29 场 · 可出手 0 · 已结算 20 ｜ <a href="wuwei_20261206.html" target="_blank">新窗口</a></span></summary>
+<iframe src="wuwei_20261206.html" loading="lazy" title="五维分析原文 2026-12-06"></iframe>
+</details>
+</div>
+</div></body></html>
