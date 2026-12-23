@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>北单 26127 期 · 逐场深度分析（500 赔率口径）</title>
+<style>
+*{box-sizing:border-box}
+body{font-family:"Microsoft YaHei","PingFang SC",sans-serif;margin:0;background:#eef1f6;color:#1f2937;line-height:1.65;}
+.container{max-width:1180px;margin:0 auto;padding:18px 20px 44px;}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:16px 18px;margin:14px 0;box-shadow:0 1px 3px rgba(16,42,84,.05);}
+h1{font-size:21px;margin:0 0 6px;color:#0b2a4a;}
+h2{font-size:17px;margin:0 0 10px;color:#0b2a4a;border-left:4px solid #e53935;padding-left:9px;}
+h3{font-size:14px;margin:12px 0 6px;color:#123a63;}
+.sub{color:#6b7280;font-size:12.5px;margin:6px 0 10px;}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0;}
+.meta span{background:#f1f5f9;border:1px solid #e2e8f0;border-radius:6px;padding:4px 9px;font-size:12px;color:#374151;}
+.notice{background:#fff8e6;border:1px solid #f0c674;border-radius:8px;padding:10px 12px;font-size:12.5px;color:#7c4a03;margin:10px 0;}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+table{width:100%;border-collapse:collapse;font-size:12.5px;}
+th{background:#0b2a4a;color:#fff;padding:7px 7px;font-weight:600;white-space:nowrap;}
+td{border-bottom:1px solid #e8eef6;padding:7px 7px;text-align:center;vertical-align:middle;}
+tr:nth-child(even) td{background:#f8fafd;}
+td.l{text-align:left;white-space:normal;}
+.tag{display:inline-block;border-radius:5px;padding:1px 7px;font-size:11.5px;font-weight:700;white-space:nowrap;margin:1px 2px;}
+.t-main{background:#b45309;color:#fff;} .t-sec{background:#e8f0fb;color:#1e4a7a;}
+.t-blue{background:#0b2a4a;color:#fff;} .t-green{background:#0e9f6e;color:#fff;}
+.t-gray{background:#f1f5f9;color:#6b7280;} .t-warn{background:#fee2e2;color:#991b1b;}
+.match{border:1px solid #dfe7f1;border-radius:10px;background:#fff;margin:14px 0;overflow:hidden;}
+.mhead{background:linear-gradient(135deg,#0b2a4a,#1e4a7a);color:#fff;padding:10px 14px;display:flex;flex-wrap:wrap;gap:8px;align-items:baseline;}
+.mhead .no{font-size:18px;font-weight:800;}
+.mhead .vs{font-size:15px;font-weight:700;}
+.mhead .lg{font-size:12px;opacity:.85;}
+.mhead .kick{font-size:12px;opacity:.85;margin-left:auto;}
+.mbody{padding:12px 14px 6px;}
+.concl{background:#fff7e8;border:1px solid #f0c674;border-radius:8px;padding:9px 12px;font-size:13.5px;color:#7c4a03;font-weight:600;margin:4px 0 10px;}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+@media(max-width:860px){.grid{grid-template-columns:1fr;}}
+.box{border:1px solid #e8eef6;border-radius:8px;padding:9px 11px;background:#fbfdff;font-size:12.5px;}
+.box b{color:#0b2a4a;}
+.box ul{margin:4px 0 0;padding-left:16px;} .box li{margin:3px 0;}
+.kv{display:grid;grid-template-columns:96px 1fr;gap:3px 8px;font-size:12.5px;}
+.kv .k{color:#6b7280;}
+.block{margin:8px 0 0;font-size:12.5px;}
+.block .lbl{font-weight:700;color:#0b2a4a;margin-right:4px;}
+.small{font-size:11.5px;color:#6b7280;}
+.foot{font-size:11.5px;color:#6b7280;text-align:center;padding:14px 20px 26px;line-height:1.9;}
+a{color:#1d4ed8;}
+details.fold{border:1px solid #e2e8f0;border-radius:8px;margin:10px 0;background:#fbfdff;}
+details.fold>summary{cursor:pointer;padding:9px 12px;font-size:12.5px;color:#4b5563;}
+.fold-body{padding:2px 12px 12px;font-size:12px;color:#4b5563;}
+.bar{display:inline-block;height:8px;border-radius:4px;background:linear-gradient(90deg,#1e4a7a,#3b82f6);vertical-align:middle;}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="card">
+    <h1>北单 26127 期 · 逐场深度分析（500 赔率口径）</h1>
+    <div class="sub">生成时间 2026-12-22 20:55　·　共 14 场足球逐场卡片 + 11 场冰球参考　·　
+      三路方向性计分：市场锚（北单官方 SP）＋ 欧指迁移 ＋ 亚盘迁移 ＋ 大小球水平 ＋ 模型背离 ＋ 爆冷指数</div>
+    <div class="meta">
+      <span>500 欧指 30 家</span><span>500 亚盘 11~16 家</span><span>500 大小球 14~17 家</span>
+      <span>往期样本 13923 场</span><span>三路缩放系数 0.012</span>
+      <span>单选门槛 ≥50% 且领先 ≥15pp</span>
+    </div>
+    <div class="notice">
+      <b>怎么看：</b>① 每场「结论」给胜平负与胜负过关首选；②「依据」列出 500 欧指/亚盘/大小球、泊松模型、官方 SP 与往期同盘口基线；
+      ③「三路方向性计分」列明每个因子加减分，市场锚是主体、因子只做微调（缩放系数 0.012）；④ 扩展玩法只给前两选项、标注参考；
+      ⑤ 所有预测均登记台账，开奖后自动对账归因，参数不自动生效；
+      ⑥ 北单 SP 是浮动奖池价，早盘池小时可能与 500 百家欧指明显背离（本页同时列两边，开赛前以最新 SP 为准）。
+    </div>
+    <div class="notice" style="background:#eef6ff;border-color:#b9d4f5;color:#1e3a5f">
+      <b>方法依据：</b>1144 场赛前赔率+真实比分的时间外回测显示，市场权重 1.00（纯市场）命中 57.85%，
+      往期频率权重 0.80 仅 57.56%，故往期频率只作背景基线、不进方向计分；三路因子阈值（2.0pp / 0.8pp / 5pp）与竞彩方向性计分同源。
+      北单自身无法反推历史赛前 SP，本页因子增量尚待逐期台账累积 ≥50 场后再评估是否调整。
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>逐场总览</h2>
+    <div class="scroll"><table>
+      <tr><th>场次</th><th>联赛/时间</th><th>对阵（让球）</th><th>500 欧指去水 主/平/客 %</th><th>胜平负 200 首选</th><th>胜负过关 270</th><th>爆冷指数</th></tr>
+      <tr><td><b>1</b></td><td class='l'>葡甲<br><span class='small'>12-23 01:55</span></td><td class='l'>波尔图B队 vs 葡萄牙体育B队<br><span class='small'>让球 +0 / 过关 +0.5</span></td><td>25/26/48</td><td><span class='tag t-blue'>负+胜</span> 49.9%<br><span class='small'>2 注</span></td><td>观望</td><td>0</td></tr><tr><td><b>2</b></td><td class='l'>葡超<br><span class='small'>12-23 02:40</span></td><td class='l'>布拉加 vs 维塞乌学院<br><span class='small'>让球 -1 / 过关 -1.5</span></td><td>65/20/15</td><td><span class='tag t-blue'>胜+平</span> 38.7%<br><span class='small'>2 注</span></td><td>负 63%</td><td>3</td></tr><tr><td><b>3</b></td><td class='l'>英锦赛<br><span class='small'>12-23 02:55</span></td><td class='l'>巴尼特 vs 莱斯特城<br><span class='small'>让球 +1 / 过关 +0.5</span></td><td>21/23/56</td><td><span class='tag t-blue'>负+胜</span> 36.0%<br><span class='small'>2 注</span></td><td>负 61%</td><td>3</td></tr><tr><td><b>4</b></td><td class='l'>英锦赛<br><span class='small'>12-23 02:55</span></td><td class='l'>诺茨郡 vs 布莱克浦<br><span class='small'>让球 +0 / 过关 -0.5</span></td><td>48/26/26</td><td><span class='tag t-main'>胜</span> 56.1%<br><span class='small'>1 注</span></td><td>胜 58%</td><td>0</td></tr><tr><td><b>5</b></td><td class='l'>英甲<br><span class='small'>12-23 03:40</span></td><td class='l'>曼斯菲尔德 vs 莱顿东方<br><span class='small'>让球 +0 / 过关 -0.5</span></td><td>46/26/27</td><td><span class='tag t-blue'>负+胜</span> 42.1%<br><span class='small'>2 注</span></td><td>负 62%</td><td>1</td></tr><tr><td><b>6</b></td><td class='l'>意超杯<br><span class='small'>12-23 03:55</span></td><td class='l'>国际米兰 vs 拉齐奥<br><span class='small'>让球 +0 / 过关 -0.5</span></td><td>54/23/23</td><td><span class='tag t-blue'>胜+平</span> 46.0%<br><span class='small'>2 注</span></td><td>观望</td><td>2</td></tr><tr><td><b>7</b></td><td class='l'>葡超<br><span class='small'>12-23 04:40</span></td><td class='l'>葡萄牙体育 vs 埃斯托里尔<br><span class='small'>让球 -2 / 过关 -2.5</span></td><td>79/13/8</td><td><span class='tag t-blue'>胜+平</span> 45.8%<br><span class='small'>2 注</span></td><td>负 55%</td><td>2</td></tr><tr><td><b>8</b></td><td class='l'>希腊杯<br><span class='small'>12-23 22:55</span></td><td class='l'>OFI克里特 vs 特里波利斯之星<br><span class='small'>让球 +0 / 过关 -0.5</span></td><td>44/28/27</td><td><span class='tag t-main'>胜</span> 63.5%<br><span class='small'>1 注</span></td><td>胜 69%</td><td>0</td></tr><tr><td><b>9</b></td><td class='l'>希腊杯<br><span class='small'>12-23 22:55</span></td><td class='l'>基菲西亚 vs 卡拉玛塔<br><span class='small'>让球 +0 / 过关 -0.5</span></td><td>41/28/31</td><td><span class='tag t-blue'>胜+平</span> 48.8%<br><span class='small'>2 注</span></td><td>负 55%</td><td>1</td></tr><tr><td><b>10</b></td><td class='l'>希腊超<br><span class='small'>12-24 01:55</span></td><td class='l'>奥林匹亚科斯 vs 雅典AEK<br><span class='small'>让球 +0 / 过关 -0.5</span></td><td>50/26/24</td><td><span class='tag t-main'>胜</span> 58.8%<br><span class='small'>1 注</span></td><td>胜 62%</td><td>0</td></tr><tr><td><b>11</b></td><td class='l'>葡甲<br><span class='small'>12-24 01:55</span></td><td class='l'>波尔蒂芒斯 vs 洛罗萨卢西塔尼亚<br><span class='small'>让球 +0 / 过关 -0.5</span></td><td>40/29/30</td><td><span class='tag t-blue'>负+胜</span> 45.4%<br><span class='small'>2 注</span></td><td>负 69%</td><td>1</td></tr><tr><td><b>12</b></td><td class='l'>苏冠<br><span class='small'>12-24 03:25</span></td><td class='l'>阿布罗斯 vs 因弗内斯<br><span class='small'>让球 +1 / 过关 +0.5</span></td><td>23/25/52</td><td><span class='tag t-blue'>胜+平</span> 48.2%<br><span class='small'>2 注</span></td><td>观望</td><td>2</td></tr><tr><td><b>13</b></td><td class='l'>苏冠<br><span class='small'>12-24 03:40</span></td><td class='l'>艾尔联 vs 格里诺克摩顿<br><span class='small'>让球 -1 / 过关 -0.5</span></td><td>56/25/20</td><td><span class='tag t-blue'>负+平</span> 40.4%<br><span class='small'>2 注</span></td><td>胜 62%</td><td>3</td></tr><tr><td><b>14</b></td><td class='l'>葡甲<br><span class='small'>12-24 04:10</span></td><td class='l'>通德拉 vs 本菲卡B队<br><span class='small'>让球 +0 / 过关 -0.5</span></td><td>47/26/26</td><td><span class='tag t-blue'>胜+负</span> 43.0%<br><span class='small'>2 注</span></td><td>负 59%</td><td>1</td></tr>
+    </table></div>
+    <div class="sub">胜平负首选展示「首选+次选」＝实际注数：单选 1 注、双选 2 注；双选成本翻倍，命中腿 SP 需 ≥3.08 才打平（单选 SP 需 ≥1.54）。</div>
+  </div>
+
+  
+  <div class="card">
+    <div class="grid" style="grid-template-columns:repeat(5,1fr)">
+      <div class="box"><div class="small">足球逐场分析</div><b style="font-size:20px">14 场</b></div>
+      <div class="box"><div class="small">胜平负 200 · 单选</div><b style="font-size:20px">3 场</b></div>
+      <div class="box"><div class="small">胜平负 200 · 双选</div><b style="font-size:20px">11 场</b><div class="small">共 25 注</div></div>
+      <div class="box"><div class="small">胜负过关 270 · 出票</div><b style="font-size:20px">11 场</b></div>
+      <div class="box"><div class="small">胜负过关 270 · 观望</div><b style="font-size:20px">3 场</b><div class="small">两路概率接近（差 &lt; 4pp）</div></div>
+    </div>
+    <div class="sub">注数口径：单选 1 注、双选 2 注；270 出票每场 1 注，观望不出。总注数 36 注（不含冰球参考）。</div>
+  </div>
+
+
+  
+<div class="match" id="m1">
+  <div class="mhead">
+    <span class="no">1</span>
+    <span class="vs">波尔图B队 vs 葡萄牙体育B队</span>
+    <span class="lg">葡甲 · 让球 +0 / 过关 +0.5</span>
+    <span class="kick">2026-12-23 01:55:00</span>
+  </div>
+  <div class="mbody">
+    <div class="concl">胜平负（让球 +0）首选「负」49.91%，次选「胜」28.20%；双选 2 注。胜负过关（让球 +0.5）两路接近（负 52.2%），观望。</div>
+    <div style="margin:4px 0 8px">胜平负推荐：<span class='tag t-main'>负（SP 2.0）</span><span class='tag t-sec'>胜（SP 3.54）</span> <span class="small">（2 注，双选）</span></div>
+    <div class='block small'>本期正式预测（12:41 落盘，对照用、本页不改动）：200 既有：负+胜（负 49.2%）；270 既有：负（负 60.0%）</div>
+    <div class="grid">
+      <div class='box'><b>市场面（500 赔率 + 北单官方）</b><div class='block'>欧指 30 家去水：<b>主胜 25.4% / 平 26.3% / 客胜 48.3%</b>；初盘 25.9/26.0/48.1%，主胜迁移 -0.51pp（升 7 / 降 7 / 平 16 家，离散度 0.7pp）</div><div class='block'>亚盘 12 家：主盘 <b>0.5 → 0.5</b>，主队盘口覆盖率 50.2% → 50.3%（力度 +0.04pp）</div><div class='block'>大小球 13 家：主盘 <b>2.75 → 2.75</b>，大球等效概率 47.7%（-1.22pp）</div><div class='block'>北单 200（让球 +0）官方即时 SP：胜 3.54 / 平 4.56 / 负 2.0 → 去水 28.2/21.9/49.9%<span class='small'>（官方最新即时）</span></div><div class='block'>北单 270（让球 +0.5）官方即时 SP：胜 2.1 / 负 1.9 → 去水 47.5/52.5%</div></div>
+      <div class='box'><b>泊松模型（500 欧指 + 大小球拟合，作校验）</b><div class='block'>期望进球：主 1.25 / 客 1.75 / 总 3.00；模型胜平负：27.4/23.5/49.1%</div><div class='block'>模型 200 让球胜平负：27.4/23.5/49.1%；模型 270：胜 50.9% / 负 49.1%</div><div class='block'>最可能比分：1:1 10.9%、1:2 9.5%、0:1 8.7%、0:2 7.6%</div></div>
+      <div class='box'><b>三路方向性计分（200 让球胜平负）</b><div class='block'>本期无因子加减分，按市场锚原样。</div><div class='block'>池分：胜 +0.0 / 平 +0.0 / 负 +0.0；最终概率：胜 28.2% / 平 21.9% / 负 49.9%</div></div>
+      <div class='box'><b>胜负过关（270）</b><div class='block'>让球 +0.5；市场去水 胜 47.5% / 负 52.5%；最终 胜 47.8% / 负 52.2%</div><ul><li>模型背离：胜 +1</li></ul><div class='block' style='color:#991b1b'><b>两路概率接近，按规则观望、不单选。</b></div></div>
+      <div class='box'><b>往期同盘口基线（背景参照，不改方向）</b><ul><li>200 同盘口（+0）886 场：胜 39.5% / 平 27.7% / 负 32.8%</li><li>270 同盘口（+0.5）407 场：胜 55.3% / 负 44.7%</li><li>200 全样本 3420 场：胜 43.1% / 平 24.4% / 负 32.5%</li><li>270 足球全样本 1888 场：胜 50.7% / 负 49.3%</li></ul></div>
+      <div class='box'><b>扩展玩法参考（非主力档，前两选项）</b><div class='small'>半全场按官方代码：3=胜 / 1=平 / 0=负（如 3-3 即半场胜、全场胜）；总进球 7+ 为七球及以上。</div><ul><li><b>上下盘单双</b>（210）：「上单」36.7%；「上双」25.2% <span class='small'>[500 平均赔率]</span></li><li><b>总进球</b>（230）：「3」24.5%；「2」20.0% <span class='small'>[500 平均赔率]</span></li><li><b>半全场</b>（240）：「0-0」27.0%；「1-0」16.4% <span class='small'>[500 平均赔率]</span></li><li><b>比分</b>（250）：「1:2」12.6%；「2:2」10.3% <span class='small'>[北单官方即时]</span></li></ul></div>
+    </div>
+    <div class="box" style="margin-top:10px">
+      <b>逐场研判</b>
+      <div class="block"><span class="lbl">依据</span><ul><li>500 欧指 30 家去水：主胜 25.4%、平 26.3%、客胜 48.3%；初盘→即时主胜 -0.51pp（升 7 / 降 7 / 平 16 家）</li><li>500 亚盘 12 家主盘：0.5→0.5，主队盘口覆盖率 50.2%→50.3%（力度 +0.04pp）</li><li>500 大小球 13 家主盘 2.75→2.75，大球等效概率 48.9%→47.7%（-1.22pp）</li><li>泊松拟合（欧指+大小球）：主队期望 1.25 球、客队 1.75 球，总进球期望 3.00；模型胜平负 27.4/23.5/49.1%</li><li>北单官方 200 即时 SP 去水：胜 28.2%、平 21.9%、负 49.9%（官方最新即时）；首选与市场最热一致</li><li>往期同盘口（让球 +0）886 场：胜 39.5% / 平 27.7% / 负 32.8%（背景参照，不改方向）</li></ul></div>
+      <div class="block"><span class="lbl">防守点</span><ul><li>未达单选门槛，需双选</li><li>胜负过关两路接近（47.8/52.2%），不建议单选</li></ul></div>
+      <div class="block"><span class="lbl">建议</span><ul><li>胜平负双选「负+胜」共 2 注；双选成本翻倍，命中腿 SP 需 ≥3.08</li><li>胜负过关观望，不单选</li></ul></div>
+      <div class="block"><span class="lbl">推翻条件</span>开赛前 500 主胜去水概率反向变动 ≥2.0pp（当前 25.4%）；官方 200 即时 SP 使让球方向市场最热易主；大小球主盘脱离 2.75（变动 0.25 球以上）</div>
+      
+    </div>
+  </div>
+</div>
+<div class="match" id="m2">
+  <div class="mhead">
+    <span class="no">2</span>
+    <span class="vs">布拉加 vs 维塞乌学院</span>
+    <span class="lg">葡超 · 让球 -1 / 过关 -1.5</span>
+    <span class="kick">2026-12-23 02:40:00</span>
+  </div>
+  <div class="mbody">
+    <div class="concl">胜平负（让球 -1）首选「胜」38.66%，次选「平」33.50%；双选 2 注。胜负过关（让球 -1.5）首选「负」62.7%。</div>
+    <div style="margin:4px 0 8px">胜平负推荐：<span class='tag t-main'>胜（SP 2.44）</span><span class='tag t-sec'>平（SP 2.99）</span> <span class="small">（2 注，双选）</span></div>
+    <div class='block small'>本期正式预测（12:41 落盘，对照用、本页不改动）：200 既有：胜+平（胜 41.2%）；270 既有：负（负 60.1%）</div>
+    <div class="grid">
+      <div class='box'><b>市场面（500 赔率 + 北单官方）</b><div class='block'>欧指 30 家去水：<b>主胜 65.0% / 平 20.5% / 客胜 14.5%</b>；初盘 67.9/19.7/12.4%，主胜迁移 -2.91pp（升 0 / 降 26 / 平 4 家，离散度 1.4pp）</div><div class='block'>亚盘 16 家：主盘 <b>-1.25 → -1.25</b>，主队盘口覆盖率 50.5% → 47.8%（力度 -2.76pp）</div><div class='block'>大小球 16 家：主盘 <b>2.75 → 3</b>，大球等效概率 47.7%（-3.14pp）</div><div class='block'>北单 200（让球 -1）官方即时 SP：胜 2.44 / 平 2.99 / 负 3.89 → 去水 40.9/33.4/25.7%<span class='small'>（官方最新即时）</span></div><div class='block'>北单 270（让球 -1.5）官方即时 SP：胜 2.52 / 负 1.65 → 去水 39.6/60.4%</div></div>
+      <div class='box'><b>泊松模型（500 欧指 + 大小球拟合，作校验）</b><div class='block'>期望进球：主 2.15 / 客 0.95 / 总 3.10；模型胜平负：64.8/19.6/15.6%</div><div class='block'>模型 200 让球胜平负：41.2/23.6/35.2%；模型 270：胜 41.2% / 负 58.8%</div><div class='block'>最可能比分：2:0 10.4%、2:1 9.9%、1:0 9.7%、1:1 9.2%</div></div>
+      <div class='box'><b>三路方向性计分（200 让球胜平负）</b><table><tr><th>因子</th><th>加减分</th><th>说明</th></tr><tr><td>欧指迁移</td><td>胜 −2 / 负 +2</td><td class='l'>主胜概率变化 -2.91pp（走弱）</td></tr><tr><td>亚盘迁移</td><td>胜 −2 / 负 +2</td><td class='l'>盘口力度变化 -2.76pp（走弱）</td></tr><tr><td>模型背离</td><td>平 −2</td><td class='l'>泊松模型比市场低 -9.8pp</td></tr><tr><td>模型背离</td><td>负 +2</td><td class='l'>泊松模型比市场高 +9.5pp</td></tr><tr><td>爆冷指数</td><td>平 +3 / 对家 +1.5</td><td class='l'>市场最热集中度偏低（低于 42%）；平局隐含偏高（≥27%）</td></tr></table><div class='block'>池分：胜 -4.0 / 平 +1.0 / 负 +7.5；最终概率：胜 38.7% / 平 33.5% / 负 27.8%</div></div>
+      <div class='box'><b>胜负过关（270）</b><div class='block'>让球 -1.5；市场去水 胜 39.6% / 负 60.4%；最终 胜 37.3% / 负 62.7%</div><ul><li>欧指迁移：胜 −2 / 负 +2</li><li>亚盘迁移：胜 −2 / 负 +2</li></ul></div>
+      <div class='box'><b>往期同盘口基线（背景参照，不改方向）</b><ul><li>200 同盘口（-1）353 场：胜 35.1% / 平 25.2% / 负 39.7%</li><li>270 同盘口（-1.5）218 场：胜 44.5% / 负 55.5%</li><li>200 全样本 3420 场：胜 43.1% / 平 24.4% / 负 32.5%</li><li>270 足球全样本 1888 场：胜 50.7% / 负 49.3%</li></ul></div>
+      <div class='box'><b>扩展玩法参考（非主力档，前两选项）</b><div class='small'>半全场按官方代码：3=胜 / 1=平 / 0=负（如 3-3 即半场胜、全场胜）；总进球 7+ 为七球及以上。</div><ul><li><b>上下盘单双</b>（210）：「上单」35.6%；「上双」25.4% <span class='small'>[500 平均赔率]</span></li><li><b>总进球</b>（230）：「3」25.2%；「4」20.3% <span class='small'>[500 平均赔率]</span></li><li><b>半全场</b>（240）：「3-3」41.1%；「1-3」21.8% <span class='small'>[500 平均赔率]</span></li><li><b>比分</b>（250）：「2:1」14.7%；「3:1」9.3% <span class='small'>[北单官方即时]</span></li></ul></div>
+    </div>
+    <div class="box" style="margin-top:10px">
+      <b>逐场研判</b>
+      <div class="block"><span class="lbl">依据</span><ul><li>500 欧指 30 家去水：主胜 65.0%、平 20.5%、客胜 14.5%；初盘→即时主胜 -2.91pp（升 0 / 降 26 / 平 4 家）</li><li>500 亚盘 16 家主盘：-1.25→-1.25，主队盘口覆盖率 50.5%→47.8%（力度 -2.76pp）</li><li>500 大小球 16 家主盘 2.75→3.0，大球等效概率 50.9%→47.7%（-3.14pp）</li><li>泊松拟合（欧指+大小球）：主队期望 2.15 球、客队 0.95 球，总进球期望 3.10；模型胜平负 64.8/19.6/15.6%</li><li>北单官方 200 即时 SP 去水：胜 40.9%、平 33.4%、负 25.7%（官方最新即时）；首选与市场最热一致</li><li>往期同盘口（让球 -1）353 场：胜 35.1% / 平 25.2% / 负 39.7%（背景参照，不改方向）</li></ul></div>
+      <div class="block"><span class="lbl">防守点</span><ul><li>爆冷指数 3：市场最热集中度偏低（低于 42%）、平局隐含偏高（≥27%）</li><li>首选与次选只差 5.2 个百分点，按规则用双选覆盖</li><li>未达单选门槛，需双选</li></ul></div>
+      <div class="block"><span class="lbl">建议</span><ul><li>胜平负双选「胜+平」共 2 注；双选成本翻倍，命中腿 SP 需 ≥3.08</li><li>胜负过关单选「负」1 注，SP 1.65；两玩法合计 3 注</li></ul></div>
+      <div class="block"><span class="lbl">推翻条件</span>开赛前 500 主胜去水概率反向变动 ≥2.0pp（当前 65.0%）；官方 200 即时 SP 使让球方向市场最热易主；大小球主盘脱离 3.0（变动 0.25 球以上）</div>
+      
+    </div>
+  </div>
+</div>
+<div class="match" id="m3">
+  <div class="mhead">
+    <span class="no">3</span>
+    <span class="vs">巴尼特 vs 莱斯特城</span>
+    <span class="lg">英锦赛 · 让球 +1 / 过关 +0.5</span>
+    <span class="kick">2026-12-23 02:55:00</span>
+  </div>
+  <div class="mbody">
+    <div class="concl">胜平负（让球 +1）首选「负」35.98%，次选「胜」35.43%；双选 2 注。胜负过关（让球 +0.5）首选「负」61.0%。</div>
+    <div style="margin:4px 0 8px">胜平负推荐：<span class='tag t-main'>负（SP 2.92）</span><span class='tag t-sec'>胜（SP 2.71）</span> <span class="small">（2 注，双选）</span></div>
+    <div class='block small'>本期正式预测（12:41 落盘，对照用、本页不改动）：200 既有：胜（胜 37.4%）；270 既有：负（负 56.3%）</div>
+    <div class="grid">
+      <div class='box'><b>市场面（500 赔率 + 北单官方）</b><div class='block'>欧指 30 家去水：<b>主胜 20.5% / 平 23.4% / 客胜 56.0%</b>；初盘 26.3/24.3/49.4%，主胜迁移 -5.78pp（升 1 / 降 26 / 平 3 家，离散度 1.1pp）</div><div class='block'>亚盘 16 家：主盘 <b>0.5 → 0.75</b>，主队盘口覆盖率 49.8% → 47.5%（力度 -5.26pp）</div><div class='block'>大小球 17 家：主盘 <b>3.25 → 3</b>，大球等效概率 49.8%（-0.52pp）</div><div class='block'>北单 200（让球 +1）官方即时 SP：胜 2.71 / 平 3.44 / 负 2.92 → 去水 36.8/29.0/34.2%<span class='small'>（官方最新即时）</span></div><div class='block'>北单 270（让球 +0.5）官方即时 SP：胜 2.42 / 负 1.7 → 去水 41.3/58.7%</div></div>
+      <div class='box'><b>泊松模型（500 欧指 + 大小球拟合，作校验）</b><div class='block'>期望进球：主 1.15 / 客 2.00 / 总 3.15；模型胜平负：21.5/21.5/57.0%</div><div class='block'>模型 200 让球胜平负：43.0/23.0/34.0%；模型 270：胜 43.0% / 负 57.0%</div><div class='block'>最可能比分：1:1 9.9%、1:2 9.9%、0:1 8.6%、0:2 8.6%</div></div>
+      <div class='box'><b>三路方向性计分（200 让球胜平负）</b><table><tr><th>因子</th><th>加减分</th><th>说明</th></tr><tr><td>欧指迁移</td><td>胜 −2 / 负 +2</td><td class='l'>主胜概率变化 -5.78pp（走弱）</td></tr><tr><td>亚盘迁移</td><td>胜 −2 / 负 +2</td><td class='l'>盘口力度变化 -5.26pp（走弱）</td></tr><tr><td>大小球水平</td><td>平 −1</td><td class='l'>期望总进球偏高（3.15 球）</td></tr><tr><td>模型背离</td><td>胜 +2</td><td class='l'>泊松模型比市场高 +6.1pp</td></tr><tr><td>模型背离</td><td>平 −2</td><td class='l'>泊松模型比市场低 -6.0pp</td></tr><tr><td>爆冷指数</td><td>平 +3 / 对家 +1.5</td><td class='l'>市场最热集中度偏低（低于 42%）；平局隐含偏高（≥27%）</td></tr></table><div class='block'>池分：胜 -2.0 / 平 +0.0 / 负 +5.5；最终概率：胜 35.4% / 平 28.6% / 负 36.0%</div></div>
+      <div class='box'><b>胜负过关（270）</b><div class='block'>让球 +0.5；市场去水 胜 41.3% / 负 58.7%；最终 胜 39.0% / 负 61.0%</div><ul><li>欧指迁移：胜 −2 / 负 +2</li><li>亚盘迁移：胜 −2 / 负 +2</li></ul></div>
+      <div class='box'><b>往期同盘口基线（背景参照，不改方向）</b><ul><li>200 同盘口（+1）142 场：胜 47.2% / 平 23.9% / 负 28.9%</li><li>270 同盘口（+0.5）407 场：胜 55.3% / 负 44.7%</li><li>200 全样本 3420 场：胜 43.1% / 平 24.4% / 负 32.5%</li><li>270 足球全样本 1888 场：胜 50.7% / 负 49.3%</li></ul></div>
+      <div class='box'><b>扩展玩法参考（非主力档，前两选项）</b><div class='small'>半全场按官方代码：3=胜 / 1=平 / 0=负（如 3-3 即半场胜、全场胜）；总进球 7+ 为七球及以上。</div><ul><li><b>上下盘单双</b>（210）：「上单」37.7%；「上双」26.2% <span class='small'>[500 平均赔率]</span></li><li><b>总进球</b>（230）：「3」22.8%；「4」20.3% <span class='small'>[500 平均赔率]</span></li><li><b>半全场</b>（240）：「0-0」33.9%；「1-0」19.2% <span class='small'>[500 平均赔率]</span></li><li><b>比分</b>（250）：「2:2」10.5%；「1:1」10.3% <span class='small'>[北单官方即时]</span></li></ul></div>
+    </div>
+    <div class="box" style="margin-top:10px">
+      <b>逐场研判</b>
+      <div class="block"><span class="lbl">依据</span><ul><li>500 欧指 30 家去水：主胜 20.5%、平 23.4%、客胜 56.0%；初盘→即时主胜 -5.78pp（升 1 / 降 26 / 平 3 家）</li><li>500 亚盘 16 家主盘：0.5→0.75，主队盘口覆盖率 49.8%→47.5%（力度 -5.26pp）</li><li>500 大小球 17 家主盘 3.25→3.0，大球等效概率 50.3%→49.8%（-0.52pp）</li><li>泊松拟合（欧指+大小球）：主队期望 1.15 球、客队 2.00 球，总进球期望 3.15；模型胜平负 21.5/21.5/57.0%</li><li>北单官方 200 即时 SP 去水：胜 36.8%、平 29.0%、负 34.2%（官方最新即时）；首选与市场最热不一致（计分因子改判）</li><li>往期同盘口（让球 +1）142 场：胜 47.2% / 平 23.9% / 负 28.9%（背景参照，不改方向）</li></ul></div>
+      <div class="block"><span class="lbl">防守点</span><ul><li>爆冷指数 3：市场最热集中度偏低（低于 42%）、平局隐含偏高（≥27%）</li><li>首选与次选只差 0.5 个百分点，按规则用双选覆盖</li><li>未达单选门槛，需双选</li><li>平局概率 28.6%，未进主推组合，列防守点</li></ul></div>
+      <div class="block"><span class="lbl">建议</span><ul><li>胜平负双选「负+胜」共 2 注；双选成本翻倍，命中腿 SP 需 ≥3.08</li><li>胜负过关单选「负」1 注，SP 1.7；两玩法合计 3 注</li></ul></div>
+      <div class="block"><span class="lbl">推翻条件</span>开赛前 500 主胜去水概率反向变动 ≥2.0pp（当前 20.5%）；官方 200 即时 SP 使让球方向市场最热易主；大小球主盘脱离 3.0（变动 0.25 球以上）</div>
+      
+    </div>
+  </div>
+</div>
+<div class="match" id="m4">
+  <div class="mhead">
+    <span class="no">4</span>
+    <span class="vs">诺茨郡 vs 布莱克浦</span>
+    <span class="lg">英锦赛 · 让球 +0 / 过关 -0.5</span>
+    <span class="kick">2026-12-23 02:55:00</span>
+  </div>
+  <div class="mbody">
+    <div class="concl">胜平负（让球 +0）首选「胜」56.15%，次选「平」24.43%；单选 1 注。胜负过关（让球 -0.5）首选「胜」58.1%。</div>
+    <div style="margin:4px 0 8px">胜平负推荐：<span class='tag t-main'>胜（SP 1.75）</span> <span class="small">（1 注，单选）</span></div>
+    <div class='block small'>本期正式预测（12:41 落盘，对照用、本页不改动）：200 既有：胜+平（胜 58.1%）；270 既有：胜（胜 60.8%）</div>
+    <div class="grid">
+      <div class='box'><b>市场面（500 赔率 + 北单官方）</b><div class='block'>欧指 30 家去水：<b>主胜 47.8% / 平 26.5% / 客胜 25.8%</b>；初盘 47.8/25.2/27.0%，主胜迁移 +0.01pp（升 12 / 降 12 / 平 6 家，离散度 0.9pp）</div><div class='block'>亚盘 16 家：主盘 <b>-0.5 → -0.5</b>，主队盘口覆盖率 49.9% → 49.7%（力度 -0.23pp）</div><div class='block'>大小球 6 家：主盘 <b>3.25 → 2.5</b>，大球等效概率 52.8%（+6.60pp）</div><div class='block'>北单 200（让球 +0）官方即时 SP：胜 1.75 / 平 4.12 / 负 5.31 → 去水 57.0/24.2/18.8%<span class='small'>（官方最新即时）</span></div><div class='block'>北单 270（让球 -0.5）官方即时 SP：胜 1.7 / 负 2.42 → 去水 58.7/41.3%</div></div>
+      <div class='box'><b>泊松模型（500 欧指 + 大小球拟合，作校验）</b><div class='block'>期望进球：主 1.60 / 客 1.15 / 总 2.75；模型胜平负：47.8/24.8/27.4%</div><div class='block'>模型 200 让球胜平负：47.8/24.8/27.4%；模型 270：胜 47.8% / 负 52.2%</div><div class='block'>最可能比分：1:1 11.8%、1:0 10.2%、2:1 9.4%、2:0 8.2%</div></div>
+      <div class='box'><b>三路方向性计分（200 让球胜平负）</b><table><tr><th>因子</th><th>加减分</th><th>说明</th></tr><tr><td>模型背离</td><td>胜 −2</td><td class='l'>泊松模型比市场低 -9.2pp</td></tr><tr><td>模型背离</td><td>负 +2</td><td class='l'>泊松模型比市场高 +8.6pp</td></tr></table><div class='block'>池分：胜 -2.0 / 平 +0.0 / 负 +2.0；最终概率：胜 56.1% / 平 24.4% / 负 19.4%</div></div>
+      <div class='box'><b>胜负过关（270）</b><div class='block'>让球 -0.5；市场去水 胜 58.7% / 负 41.3%；最终 胜 58.1% / 负 41.9%</div><ul><li>模型背离：负 +2</li></ul></div>
+      <div class='box'><b>往期同盘口基线（背景参照，不改方向）</b><ul><li>200 同盘口（+0）886 场：胜 39.5% / 平 27.7% / 负 32.8%</li><li>270 同盘口（-0.5）773 场：胜 47.2% / 负 52.8%</li><li>200 全样本 3420 场：胜 43.1% / 平 24.4% / 负 32.5%</li><li>270 足球全样本 1888 场：胜 50.7% / 负 49.3%</li></ul></div>
+      <div class='box'><b>扩展玩法参考（非主力档，前两选项）</b><div class='small'>半全场按官方代码：3=胜 / 1=平 / 0=负（如 3-3 即半场胜、全场胜）；总进球 7+ 为七球及以上。</div><ul><li><b>上下盘单双</b>（210）：「上单」34.1%；「下双」30.6% <span class='small'>[500 平均赔率]</span></li><li><b>总进球</b>（230）：「3」23.6%；「2」21.8% <span class='small'>[500 平均赔率]</span></li><li><b>半全场</b>（240）：「3-3」31.6%；「1-3」19.0% <span class='small'>[500 平均赔率]</span></li><li><b>比分</b>（250）：「1:1」11.3%；「2:1」10.4% <span class='small'>[北单官方即时]</span></li></ul></div>
+    </div>
+    <div class="box" style="margin-top:10px">
+      <b>逐场研判</b>
+      <div class="block"><span class="lbl">依据</span><ul><li>500 欧指 30 家去水：主胜 47.8%、平 26.5%、客胜 25.8%；初盘→即时主胜 +0.01pp（升 12 / 降 12 / 平 6 家）</li><li>500 亚盘 16 家主盘：-0.5→-0.5，主队盘口覆盖率 49.9%→49.7%（力度 -0.23pp）</li><li>500 大小球 6 家主盘 3.25→2.5，大球等效概率 46.2%→52.8%（+6.60pp）</li><li>泊松拟合（欧指+大小球）：主队期望 1.60 球、客队 1.15 球，总进球期望 2.75；模型胜平负 47.8/24.8/27.4%</li><li>北单官方 200 即时 SP 去水：胜 57.0%、平 24.2%、负 18.8%（官方最新即时）；首选与市场最热一致</li><li>往期同盘口（让球 +0）886 场：胜 39.5% / 平 27.7% / 负 32.8%（背景参照，不改方向）</li></ul></div>
+      <div class="block"><span class="lbl">防守点</span><ul><li>胜负过关模型与市场偏离 -10.9pp</li></ul></div>
+      <div class="block"><span class="lbl">建议</span><ul><li>胜平负单选「胜」1 注；单选打平线＝该腿 SP 需 ≥1.54</li><li>胜负过关单选「胜」1 注，SP 1.7；两玩法合计 2 注</li></ul></div>
+      <div class="block"><span class="lbl">推翻条件</span>开赛前 500 主胜去水概率反向变动 ≥2.0pp（当前 47.8%）；官方 200 即时 SP 使让球方向市场最热易主；大小球主盘脱离 2.5（变动 0.25 球以上）</div>
+      
+    </div>
+  </div>
+</div>
+<div class="match" id="m5">
+  <div class="mhead">
+    <span class="no">5</span>
+    <span class="vs">曼斯菲尔德 vs 莱顿东方</span>
+    <span class="lg">英甲 · 让球 +0 / 过关 -0.5</span>
+    <span class="kick">2026-12-23 03:40:00</span>
+  </div>
+  <div class="mbody">
+    <div class="concl">胜平负（让球 +0）首选「负」42.10%，次选「胜」33.18%；双选 2 注。胜负过关（让球 -0.5）首选「负」61.6%。</div>
+    <div style="margin:4px 0 8px">胜平负推荐：<span class='tag t-main'>负（SP 2.31）</span><span class='tag t-sec'>胜（SP 3.15）</span> <span class="small">（2 注，双选）</span></div>
+    <div class='block small'>本期正式预测（12:41 落盘，对照用、本页不改动）：200 既有：负+胜（负 46.2%）；270 既有：负（负 60.1%）</div>
+    <div class="grid">
+      <div class='box'><b>市场面（500 赔率 + 北单官方）</b><div class='block'>欧指 30 家去水：<b>主胜 46.2% / 平 26.4% / 客胜 27.4%</b>；初盘 45.5/25.8/28.7%，主胜迁移 +0.75pp（升 18 / 降 5 / 平 7 家，离散度 1.1pp）</div><div class='block'>亚盘 16 家：主盘 <b>-0.5 → -0.5</b>，主队盘口覆盖率 46.9% → 47.8%（力度 +0.93pp）</div><div class='block'>大小球 17 家：主盘 <b>2.75 → 2.75</b>，大球等效概率 52.8%（+0.90pp）</div><div class='block'>北单 200（让球 +0）官方即时 SP：胜 3.15 / 平 3.98 / 负 2.31 → 去水 31.7/25.1/43.2%<span class='small'>（官方最新即时）</span></div><div class='block'>北单 270（让球 -0.5）官方即时 SP：胜 2.68 / 负 1.59 → 去水 37.2/62.8%</div></div>
+      <div class='box'><b>泊松模型（500 欧指 + 大小球拟合，作校验）</b><div class='block'>期望进球：主 1.85 / 客 1.40 / 总 3.25；模型胜平负：48.2/22.6/29.2%</div><div class='block'>模型 200 让球胜平负：48.2/22.6/29.2%；模型 270：胜 48.2% / 负 51.8%</div><div class='block'>最可能比分：1:1 10.0%、2:1 9.3%、1:0 7.2%、1:2 7.0%</div></div>
+      <div class='box'><b>三路方向性计分（200 让球胜平负）</b><table><tr><th>因子</th><th>加减分</th><th>说明</th></tr><tr><td>亚盘迁移</td><td>胜 +1 / 负 −1</td><td class='l'>盘口力度变化 +0.93pp</td></tr><tr><td>大小球水平</td><td>平 −1</td><td class='l'>期望总进球偏高（3.25 球）</td></tr><tr><td>模型背离</td><td>胜 +2</td><td class='l'>泊松模型比市场高 +16.5pp</td></tr><tr><td>模型背离</td><td>平 −1</td><td class='l'>泊松模型比市场低 -2.5pp</td></tr><tr><td>模型背离</td><td>负 −2</td><td class='l'>泊松模型比市场低 -14.0pp</td></tr></table><div class='block'>池分：胜 +3.0 / 平 -2.0 / 负 -3.0；最终概率：胜 33.2% / 平 24.7% / 负 42.1%</div></div>
+      <div class='box'><b>胜负过关（270）</b><div class='block'>让球 -0.5；市场去水 胜 37.2% / 负 62.8%；最终 胜 38.4% / 负 61.6%</div><ul><li>亚盘迁移：胜 +1 / 负 −1</li><li>模型背离：胜 +2</li></ul></div>
+      <div class='box'><b>往期同盘口基线（背景参照，不改方向）</b><ul><li>200 同盘口（+0）886 场：胜 39.5% / 平 27.7% / 负 32.8%</li><li>270 同盘口（-0.5）773 场：胜 47.2% / 负 52.8%</li><li>200 全样本 3420 场：胜 43.1% / 平 24.4% / 负 32.5%</li><li>270 足球全样本 1888 场：胜 50.7% / 负 49.3%</li></ul></div>
+      <div class='box'><b>扩展玩法参考（非主力档，前两选项）</b><div class='small'>半全场按官方代码：3=胜 / 1=平 / 0=负（如 3-3 即半场胜、全场胜）；总进球 7+ 为七球及以上。</div><ul><li><b>上下盘单双</b>（210）：「上单」36.5%；「下双」27.2% <span class='small'>[500 平均赔率]</span></li><li><b>总进球</b>（230）：「3」23.6%；「2」20.8% <span class='small'>[500 平均赔率]</span></li><li><b>半全场</b>（240）：「0-0」20.8%；「3-3」19.0% <span class='small'>[500 平均赔率]</span></li><li><b>比分</b>（250）：「1:1」12.8%；「1:2」10.7% <span class='small'>[北单官方即时]</span></li></ul></div>
+    </div>
+    <div class="box" style="margin-top:10px">
+      <b>逐场研判</b>
+      <div class="block"><span class="lbl">依据</span><ul><li>500 欧指 30 家去水：主胜 46.2%、平 26.4%、客胜 27.4%；初盘→即时主胜 +0.75pp（升 18 / 降 5 / 平 7 家）</li><li>500 亚盘 16 家主盘：-0.5→-0.5，主队盘口覆盖率 46.9%→47.8%（力度 +0.93pp）</li><li>500 大小球 17 家主盘 2.75→2.75，大球等效概率 51.9%→52.8%（+0.90pp）</li><li>泊松拟合（欧指+大小球）：主队期望 1.85 球、客队 1.40 球，总进球期望 3.25；模型胜平负 48.2/22.6/29.2%</li><li>北单官方 200 即时 SP 去水：胜 31.7%、平 25.1%、负 43.2%（官方最新即时）；首选与市场最热一致</li><li>往期同盘口（让球 +0）886 场：胜 39.5% / 平 27.7% / 负 32.8%（背景参照，不改方向）</li></ul></div>
+      <div class="block"><span class="lbl">防守点</span><ul><li>首选与次选只差 8.9 个百分点，按规则用双选覆盖</li><li>未达单选门槛，需双选</li><li>胜负过关模型与市场偏离 +10.9pp</li></ul></div>
+      <div class="block"><span class="lbl">建议</span><ul><li>胜平负双选「负+胜」共 2 注；双选成本翻倍，命中腿 SP 需 ≥3.08</li><li>胜负过关单选「负」1 注，SP 1.59；两玩法合计 3 注</li></ul></div>
+      <div class="block"><span class="lbl">推翻条件</span>开赛前 500 主胜去水概率反向变动 ≥2.0pp（当前 46.2%）；官方 200 即时 SP 使让球方向市场最热易主；大小球主盘脱离 2.75（变动 0.25 球以上）</div>
+      
+    </div>
+  </div>
+</div>
+<div class="match" id="m6">
+  <div class="mhead">
+    <span class="no">6</span>
+    <span class="vs">国际米兰 vs 拉齐奥</span>
+    <span class="lg">意超杯 · 让球 +0 / 过关 -0.5</span>
+    <span class="kick">2026-12-23 03:55:00</span>
+  </div>
+  <div class="mbody">
+    <div class="concl">胜平负（让球 +0）首选「胜」45.95%，次选「平」30.75%；双选 2 注。胜负过关（让球 -0.5）两路接近（负 52.2%），观望。</div>
+    <div style="margin:4px 0 8px">胜平负推荐：<span class='tag t-main'>胜（SP 2.14）</span><span class='tag t-sec'>平（SP 3.16）</span> <span class="small">（2 注，双选）</span></div>
+    <div class='block small'>本期正式预测（12:41 落盘，对照用、本页不改动）：200 既有：胜+平（胜 45.6%）；270 既有：负（负 58.1%）</div>
+    <div class="grid">
+      <div class='box'><b>市场面（500 赔率 + 北单官方）</b><div class='block'>欧指 30 家去水：<b>主胜 53.9% / 平 23.3% / 客胜 22.8%</b>；初盘 57.5/22.9/19.6%，主胜迁移 -3.60pp（升 0 / 降 28 / 平 2 家，离散度 1.1pp）</div><div class='block'>亚盘 16 家：主盘 <b>-0.75 → -0.75</b>，主队盘口覆盖率 52.4% → 49.4%（力度 -3.05pp）</div><div class='block'>大小球 5 家：主盘 <b>3 → 3.5</b>，大球等效概率 44.8%（-5.44pp）</div><div class='block'>北单 200（让球 +0）官方即时 SP：胜 2.14 / 平 3.16 / 负 4.59 → 去水 46.7/31.6/21.8%<span class='small'>（官方最新即时）</span></div><div class='block'>北单 270（让球 -0.5）官方即时 SP：胜 2.01 / 负 1.98 → 去水 49.6/50.4%</div></div>
+      <div class='box'><b>泊松模型（500 欧指 + 大小球拟合，作校验）</b><div class='block'>期望进球：主 2.10 / 客 1.35 / 总 3.45；模型胜平负：54.7/21.0/24.3%</div><div class='block'>模型 200 让球胜平负：54.7/21.0/24.3%；模型 270：胜 54.7% / 负 45.3%</div><div class='block'>最可能比分：2:1 9.4%、1:1 9.0%、2:0 7.0%、1:0 6.7%</div></div>
+      <div class='box'><b>三路方向性计分（200 让球胜平负）</b><table><tr><th>因子</th><th>加减分</th><th>说明</th></tr><tr><td>欧指迁移</td><td>胜 −2 / 负 +2</td><td class='l'>主胜概率变化 -3.60pp（走弱）</td></tr><tr><td>亚盘迁移</td><td>胜 −2 / 负 +2</td><td class='l'>盘口力度变化 -3.05pp（走弱）</td></tr><tr><td>大小球水平</td><td>平 −1</td><td class='l'>期望总进球偏高（3.45 球）</td></tr><tr><td>模型背离</td><td>胜 +2</td><td class='l'>泊松模型比市场高 +8.0pp</td></tr><tr><td>模型背离</td><td>平 −2</td><td class='l'>泊松模型比市场低 -10.6pp</td></tr><tr><td>模型背离</td><td>负 +1</td><td class='l'>泊松模型比市场高 +2.6pp</td></tr></table><div class='block'>池分：胜 -2.0 / 平 -3.0 / 负 +5.0；最终概率：胜 46.0% / 平 30.8% / 负 23.3%</div></div>
+      <div class='box'><b>胜负过关（270）</b><div class='block'>让球 -0.5；市场去水 胜 49.6% / 负 50.4%；最终 胜 47.8% / 负 52.2%</div><ul><li>欧指迁移：胜 −2 / 负 +2</li><li>亚盘迁移：胜 −2 / 负 +2</li><li>模型背离：胜 +2</li></ul><div class='block' style='color:#991b1b'><b>两路概率接近，按规则观望、不单选。</b></div></div>
+      <div class='box'><b>往期同盘口基线（背景参照，不改方向）</b><ul><li>200 同盘口（+0）886 场：胜 39.5% / 平 27.7% / 负 32.8%</li><li>270 同盘口（-0.5）773 场：胜 47.2% / 负 52.8%</li><li>200 全样本 3420 场：胜 43.1% / 平 24.4% / 负 32.5%</li><li>270 足球全样本 1888 场：胜 50.7% / 负 49.3%</li></ul></div>
+      <div class='box'><b>扩展玩法参考（非主力档，前两选项）</b><div class='small'>半全场按官方代码：3=胜 / 1=平 / 0=负（如 3-3 即半场胜、全场胜）；总进球 7+ 为七球及以上。</div><ul><li><b>上下盘单双</b>（210）：「上单」37.5%；「上双」30.7% <span class='small'>[500 平均赔率]</span></li><li><b>总进球</b>（230）：「3」21.1%；「4」20.4% <span class='small'>[500 平均赔率]</span></li><li><b>半全场</b>（240）：「3-3」25.6%；「1-3」15.7% <span class='small'>[500 平均赔率]</span></li><li><b>比分</b>（250）：「2:1」13.0%；「1:1」9.5% <span class='small'>[北单官方即时]</span></li></ul></div>
+    </div>
+    <div class="box" style="margin-top:10px">
+      <b>逐场研判</b>
+      <div class="block"><span class="lbl">依据</span><ul><li>500 欧指 30 家去水：主胜 53.9%、平 23.3%、客胜 22.8%；初盘→即时主胜 -3.60pp（升 0 / 降 28 / 平 2 家）</li><li>500 亚盘 16 家主盘：-0.75→-0.75，主队盘口覆盖率 52.4%→49.4%（力度 -3.05pp）</li><li>500 大小球 5 家主盘 3.0→3.5，大球等效概率 50.3%→44.8%（-5.44pp）</li><li>泊松拟合（欧指+大小球）：主队期望 2.10 球、客队 1.35 球，总进球期望 3.45；模型胜平负 54.7/21.0/24.3%</li><li>北单官方 200 即时 SP 去水：胜 46.7%、平 31.6%、负 21.8%（官方最新即时）；首选与市场最热一致</li><li>往期同盘口（让球 +0）886 场：胜 39.5% / 平 27.7% / 负 32.8%（背景参照，不改方向）</li></ul></div>
+      <div class="block"><span class="lbl">防守点</span><ul><li>未达单选门槛，需双选</li><li>胜负过关两路接近（47.8/52.2%），不建议单选</li><li>胜负过关模型与市场偏离 +5.1pp</li></ul></div>
+      <div class="block"><span class="lbl">建议</span><ul><li>胜平负双选「胜+平」共 2 注；双选成本翻倍，命中腿 SP 需 ≥3.08</li><li>胜负过关观望，不单选</li></ul></div>
+      <div class="block"><span class="lbl">推翻条件</span>开赛前 500 主胜去水概率反向变动 ≥2.0pp（当前 53.9%）；官方 200 即时 SP 使让球方向市场最热易主；大小球主盘脱离 3.5（变动 0.25 球以上）</div>
+      
+    </div>
+  </div>
+</div>
+<div class="match" id="m7">
+  <div class="mhead">
+    <span class="no">7</span>
+    <span class="vs">葡萄牙体育 vs 埃斯托里尔</span>
+    <span class="lg">葡超 · 让球 -2 / 过关 -2.5</span>
+    <span class="kick">2026-12-23 04:40:00</span>
+  </div>
+  <div class="mbody">
+    <div class="concl">胜平负（让球 -2）首选「胜」45.84%，次选「平」30.38%；双选 2 注。胜负过关（让球 -2.5）首选「负」55.1%。</div>
+    <div style="margin:4px 0 8px">胜平负推荐：<span class='tag t-main'>胜（SP 2.16）</span><span class='tag t-sec'>平（SP 3.22）</span> <span class="small">（2 注，双选）</span></div>
+    <div class='block small'>本期正式预测（12:41 落盘，对照用、本页不改动）：200 既有：胜+平（胜 43.2%）；270 既有：负（负 52.0%）</div>
+    <div class="grid">
+      <div class='box'><b>市场面（500 赔率 + 北单官方）</b><div class='block'>欧指 30 家去水：<b>主胜 79.4% / 平 12.9% / 客胜 7.8%</b>；初盘 80.1/12.4/7.4%，主胜迁移 -0.74pp（升 5 / 降 9 / 平 16 家，离散度 1.3pp）</div><div class='block'>亚盘 16 家：主盘 <b>-2 → -2</b>，主队盘口覆盖率 51.7% → 51.0%（力度 -0.68pp）</div><div class='block'>大小球 17 家：主盘 <b>3.5 → 3.5</b>，大球等效概率 48.9%（-1.33pp）</div><div class='block'>北单 200（让球 -2）官方即时 SP：胜 2.16 / 平 3.22 / 负 4.37 → 去水 46.2/31.0/22.8%<span class='small'>（官方最新即时）</span></div><div class='block'>北单 270（让球 -2.5）官方即时 SP：胜 2.19 / 负 1.83 → 去水 45.5/54.5%</div></div>
+      <div class='box'><b>泊松模型（500 欧指 + 大小球拟合，作校验）</b><div class='block'>期望进球：主 2.85 / 客 0.80 / 总 3.65；模型胜平负：79.4/12.9/7.7%</div><div class='block'>模型 200 让球胜平负：38.4/21.2/40.3%；模型 270：胜 38.4% / 负 61.6%</div><div class='block'>最可能比分：2:0 10.6%、3:0 10.0%、2:1 8.4%、3:1 8.0%</div></div>
+      <div class='box'><b>三路方向性计分（200 让球胜平负）</b><table><tr><th>因子</th><th>加减分</th><th>说明</th></tr><tr><td>大小球水平</td><td>平 −1</td><td class='l'>期望总进球偏高（3.65 球）</td></tr><tr><td>模型背离</td><td>胜 −2</td><td class='l'>泊松模型比市场低 -7.7pp</td></tr><tr><td>模型背离</td><td>平 −2</td><td class='l'>泊松模型比市场低 -9.7pp</td></tr><tr><td>模型背离</td><td>负 +2</td><td class='l'>泊松模型比市场高 +17.5pp</td></tr></table><div class='block'>池分：胜 -2.0 / 平 -3.0 / 负 +2.0；最终概率：胜 45.8% / 平 30.4% / 负 23.8%</div></div>
+      <div class='box'><b>胜负过关（270）</b><div class='block'>让球 -2.5；市场去水 胜 45.5% / 负 54.5%；最终 胜 44.9% / 负 55.1%</div><ul><li>模型背离：负 +2</li></ul></div>
+      <div class='box'><b>往期同盘口基线（背景参照，不改方向）</b><ul><li>200 同盘口（-2）94 场：胜 41.5% / 平 12.8% / 负 45.7%</li><li>270 同盘口（-2.5）31 场：胜 48.4% / 负 51.6%</li><li>200 全样本 3420 场：胜 43.1% / 平 24.4% / 负 32.5%</li><li>270 足球全样本 1888 场：胜 50.7% / 负 49.3%</li></ul></div>
+      <div class='box'><b>扩展玩法参考（非主力档，前两选项）</b><div class='small'>半全场按官方代码：3=胜 / 1=平 / 0=负（如 3-3 即半场胜、全场胜）；总进球 7+ 为七球及以上。</div><ul><li><b>上下盘单双</b>（210）：「上单」43.0%；「上双」34.7% <span class='small'>[500 平均赔率]</span></li><li><b>总进球</b>（230）：「4」21.6%；「3」20.1% <span class='small'>[500 平均赔率]</span></li><li><b>半全场</b>（240）：「3-3」60.4%；「1-3」16.3% <span class='small'>[500 平均赔率]</span></li><li><b>比分</b>（250）：「胜其它」18.4%；「3:1」12.5% <span class='small'>[北单官方即时]</span></li></ul></div>
+    </div>
+    <div class="box" style="margin-top:10px">
+      <b>逐场研判</b>
+      <div class="block"><span class="lbl">依据</span><ul><li>500 欧指 30 家去水：主胜 79.4%、平 12.9%、客胜 7.8%；初盘→即时主胜 -0.74pp（升 5 / 降 9 / 平 16 家）</li><li>500 亚盘 16 家主盘：-2.0→-2.0，主队盘口覆盖率 51.7%→51.0%（力度 -0.68pp）</li><li>500 大小球 17 家主盘 3.5→3.5，大球等效概率 50.2%→48.9%（-1.33pp）</li><li>泊松拟合（欧指+大小球）：主队期望 2.85 球、客队 0.80 球，总进球期望 3.65；模型胜平负 79.4/12.9/7.7%</li><li>北单官方 200 即时 SP 去水：胜 46.2%、平 31.0%、负 22.8%（官方最新即时）；首选与市场最热一致</li><li>往期同盘口（让球 -2）94 场：胜 41.5% / 平 12.8% / 负 45.7%（背景参照，不改方向）</li></ul></div>
+      <div class="block"><span class="lbl">防守点</span><ul><li>未达单选门槛，需双选</li><li>胜负过关模型与市场偏离 -7.1pp</li></ul></div>
+      <div class="block"><span class="lbl">建议</span><ul><li>胜平负双选「胜+平」共 2 注；双选成本翻倍，命中腿 SP 需 ≥3.08</li><li>胜负过关单选「负」1 注，SP 1.83；两玩法合计 3 注</li></ul></div>
+      <div class="block"><span class="lbl">推翻条件</span>开赛前 500 主胜去水概率反向变动 ≥2.0pp（当前 79.4%）；官方 200 即时 SP 使让球方向市场最热易主；大小球主盘脱离 3.5（变动 0.25 球以上）</div>
+      
+    </div>
+  </div>
+</div>
+<div class="match" id="m8">
+  <div class="mhead">
+    <span class="no">8</span>
+    <span class="vs">OFI克里特 vs 特里波利斯之星</span>
+    <span class="lg">希腊杯 · 让球 +0 / 过关 -0.5</span>
+    <span class="kick">2026-12-23 22:55:00</span>
+  </div>
+  <div class="mbody">
+    <div class="concl">胜平负（让球 +0）首选「胜」63.47%，次选「平」20.97%；单选 1 注。胜负过关（让球 -0.5）首选「胜」68.7%。</div>
+    <div style="margin:4px 0 8px">胜平负推荐：<span class='tag t-main'>胜（SP 1.54）</span> <span class="small">（1 注，单选）</span></div>
+    <div class='block small'>本期正式预测（12:41 落盘，对照用、本页不改动）：200 既有：胜（胜 71.7%）；270 既有：胜（胜 73.4%）</div>
+    <div class="grid">
+      <div class='box'><b>市场面（500 赔率 + 北单官方）</b><div class='block'>欧指 30 家去水：<b>主胜 44.4% / 平 28.2% / 客胜 27.4%</b>；初盘 45.1/28.0/26.9%，主胜迁移 -0.74pp（升 0 / 降 10 / 平 20 家，离散度 0.8pp）</div><div class='block'>亚盘 12 家：主盘 <b>-0.25 → -0.25</b>，主队盘口覆盖率 52.5% → 52.2%（力度 -0.30pp）</div><div class='block'>大小球 13 家：主盘 <b>2.25 → 2.25</b>，大球等效概率 51.0%（-0.38pp）</div><div class='block'>北单 200（让球 +0）官方即时 SP：胜 1.54 / 平 4.95 / 负 6.59 → 去水 64.7/20.1/15.1%<span class='small'>（官方最新即时）</span></div><div class='block'>北单 270（让球 -0.5）官方即时 SP：胜 1.44 / 负 3.24 → 去水 69.2/30.8%</div></div>
+      <div class='box'><b>泊松模型（500 欧指 + 大小球拟合，作校验）</b><div class='block'>期望进球：主 1.30 / 客 0.95 / 总 2.25；模型胜平负：44.6/28.2/27.2%</div><div class='block'>模型 200 让球胜平负：44.6/28.2/27.2%；模型 270：胜 44.6% / 负 55.4%</div><div class='block'>最可能比分：1:0 13.7%、1:1 13.0%、0:0 10.5%、0:1 10.0%</div></div>
+      <div class='box'><b>三路方向性计分（200 让球胜平负）</b><table><tr><th>因子</th><th>加减分</th><th>说明</th></tr><tr><td>大小球水平</td><td>平 +1</td><td class='l'>期望总进球偏低（2.25 球）</td></tr><tr><td>模型背离</td><td>胜 −2</td><td class='l'>泊松模型比市场低 -20.1pp</td></tr><tr><td>模型背离</td><td>平 +2</td><td class='l'>泊松模型比市场高 +8.0pp</td></tr><tr><td>模型背离</td><td>负 +2</td><td class='l'>泊松模型比市场高 +12.1pp</td></tr></table><div class='block'>池分：胜 -2.0 / 平 +3.0 / 负 +2.0；最终概率：胜 63.5% / 平 21.0% / 负 15.6%</div></div>
+      <div class='box'><b>胜负过关（270）</b><div class='block'>让球 -0.5；市场去水 胜 69.2% / 负 30.8%；最终 胜 68.7% / 负 31.3%</div><ul><li>模型背离：负 +2</li></ul></div>
+      <div class='box'><b>往期同盘口基线（背景参照，不改方向）</b><ul><li>200 同盘口（+0）886 场：胜 39.5% / 平 27.7% / 负 32.8%</li><li>270 同盘口（-0.5）773 场：胜 47.2% / 负 52.8%</li><li>200 全样本 3420 场：胜 43.1% / 平 24.4% / 负 32.5%</li><li>270 足球全样本 1888 场：胜 50.7% / 负 49.3%</li></ul></div>
+      <div class='box'><b>扩展玩法参考（非主力档，前两选项）</b><div class='small'>半全场按官方代码：3=胜 / 1=平 / 0=负（如 3-3 即半场胜、全场胜）；总进球 7+ 为七球及以上。</div><ul><li><b>上下盘单双</b>（210）：「上单」32.7%；「下双」25.7% <span class='small'>[500 平均赔率]</span></li><li><b>总进球</b>（230）：「2」29.3%；「3」21.1% <span class='small'>[500 平均赔率]</span></li><li><b>半全场</b>（240）：「3-3」38.0%；「1-3」18.5% <span class='small'>[500 平均赔率]</span></li><li><b>比分</b>（250）：「1:1」27.7%；「0:0」18.6% <span class='small'>[北单官方即时]</span></li></ul></div>
+    </div>
+    <div class="box" style="margin-top:10px">
+      <b>逐场研判</b>
+      <div class="block"><span class="lbl">依据</span><ul><li>500 欧指 30 家去水：主胜 44.4%、平 28.2%、客胜 27.4%；初盘→即时主胜 -0.74pp（升 0 / 降 10 / 平 20 家）</li><li>500 亚盘 12 家主盘：-0.25→-0.25，主队盘口覆盖率 52.5%→52.2%（力度 -0.30pp）</li><li>500 大小球 13 家主盘 2.25→2.25，大球等效概率 51.4%→51.0%（-0.38pp）</li><li>泊松拟合（欧指+大小球）：主队期望 1.30 球、客队 0.95 球，总进球期望 2.25；模型胜平负 44.6/28.2/27.2%</li><li>北单官方 200 即时 SP 去水：胜 64.7%、平 20.1%、负 15.1%（官方最新即时）；首选与市场最热一致</li><li>往期同盘口（让球 +0）886 场：胜 39.5% / 平 27.7% / 负 32.8%（背景参照，不改方向）</li></ul></div>
+      <div class="block"><span class="lbl">防守点</span><ul><li>胜负过关模型与市场偏离 -24.6pp</li></ul></div>
+      <div class="block"><span class="lbl">建议</span><ul><li>胜平负单选「胜」1 注；单选打平线＝该腿 SP 需 ≥1.54</li><li>胜负过关单选「胜」1 注，SP 1.44；两玩法合计 2 注</li></ul></div>
+      <div class="block"><span class="lbl">推翻条件</span>开赛前 500 主胜去水概率反向变动 ≥2.0pp（当前 44.4%）；官方 200 即时 SP 使让球方向市场最热易主；大小球主盘脱离 2.25（变动 0.25 球以上）</div>
+      
+    </div>
+  </div>
+</div>
+<div class="match" id="m9">
+  <div class="mhead">
+    <span class="no">9</span>
+    <span class="vs">基菲西亚 vs 卡拉玛塔</span>
+    <span class="lg">希腊杯 · 让球 +0 / 过关 -0.5</span>
+    <span class="kick">2026-12-23 22:55:00</span>
+  </div>
+  <div class="mbody">
+    <div class="concl">胜平负（让球 +0）首选「胜」48.80%，次选「平」34.88%；双选 2 注。胜负过关（让球 -0.5）首选「负」55.4%。</div>
+    <div style="margin:4px 0 8px">胜平负推荐：<span class='tag t-main'>胜（SP 2.03）</span><span class='tag t-sec'>平（SP 2.84）</span> <span class="small">（2 注，双选）</span></div>
+    <div class='block small'>本期正式预测（12:41 落盘，对照用、本页不改动）：200 既有：胜+平（胜 48.4%）；270 既有：胜（胜 56.3%）</div>
+    <div class="grid">
+      <div class='box'><b>市场面（500 赔率 + 北单官方）</b><div class='block'>欧指 30 家去水：<b>主胜 40.8% / 平 27.7% / 客胜 31.5%</b>；初盘 40.5/28.1/31.4%，主胜迁移 +0.31pp（升 15 / 降 5 / 平 10 家，离散度 0.9pp）</div><div class='block'>亚盘 11 家：主盘 <b>-0.25 → -0.25</b>，主队盘口覆盖率 47.1% → 47.8%（力度 +0.70pp）</div><div class='block'>大小球 14 家：主盘 <b>2.5 → 2.5</b>，大球等效概率 50.7%（+1.65pp）</div><div class='block'>北单 200（让球 +0）官方即时 SP：胜 2.03 / 平 2.84 / 负 6.37 → 去水 49.2/35.1/15.7%<span class='small'>（官方最新即时）</span></div><div class='block'>北单 270（让球 -0.5）官方即时 SP：胜 2.22 / 负 1.81 → 去水 44.9/55.1%</div></div>
+      <div class='box'><b>泊松模型（500 欧指 + 大小球拟合，作校验）</b><div class='block'>期望进球：主 1.45 / 客 1.25 / 总 2.70；模型胜平负：41.8/25.7/32.6%</div><div class='block'>模型 200 让球胜平负：41.8/25.7/32.6%；模型 270：胜 41.8% / 负 58.2%</div><div class='block'>最可能比分：1:1 12.2%、1:0 9.7%、2:1 8.8%、0:1 8.4%</div></div>
+      <div class='box'><b>三路方向性计分（200 让球胜平负）</b><table><tr><th>因子</th><th>加减分</th><th>说明</th></tr><tr><td>模型背离</td><td>胜 −2</td><td class='l'>泊松模型比市场低 -7.4pp</td></tr><tr><td>模型背离</td><td>平 −2</td><td class='l'>泊松模型比市场低 -9.5pp</td></tr><tr><td>模型背离</td><td>负 +2</td><td class='l'>泊松模型比市场高 +16.9pp</td></tr></table><div class='block'>池分：胜 -2.0 / 平 -2.0 / 负 +2.0；最终概率：胜 48.8% / 平 34.9% / 负 16.3%</div></div>
+      <div class='box'><b>胜负过关（270）</b><div class='block'>让球 -0.5；市场去水 胜 44.9% / 负 55.1%；最终 胜 44.6% / 负 55.4%</div><ul><li>模型背离：负 +1</li></ul></div>
+      <div class='box'><b>往期同盘口基线（背景参照，不改方向）</b><ul><li>200 同盘口（+0）886 场：胜 39.5% / 平 27.7% / 负 32.8%</li><li>270 同盘口（-0.5）773 场：胜 47.2% / 负 52.8%</li><li>200 全样本 3420 场：胜 43.1% / 平 24.4% / 负 32.5%</li><li>270 足球全样本 1888 场：胜 50.7% / 负 49.3%</li></ul></div>
+      <div class='box'><b>扩展玩法参考（非主力档，前两选项）</b><div class='small'>半全场按官方代码：3=胜 / 1=平 / 0=负（如 3-3 即半场胜、全场胜）；总进球 7+ 为七球及以上。</div><ul><li><b>上下盘单双</b>（210）：「上单」32.4%；「下双」30.0% <span class='small'>[500 平均赔率]</span></li><li><b>总进球</b>（230）：「3」21.4%；「1」20.7% <span class='small'>[500 平均赔率]</span></li><li><b>半全场</b>（240）：「1-1」20.3%；「3-3」18.5% <span class='small'>[500 平均赔率]</span></li><li><b>比分</b>（250）：「1:1」32.9%；「0:0」18.8% <span class='small'>[北单官方即时]</span></li></ul></div>
+    </div>
+    <div class="box" style="margin-top:10px">
+      <b>逐场研判</b>
+      <div class="block"><span class="lbl">依据</span><ul><li>500 欧指 30 家去水：主胜 40.8%、平 27.7%、客胜 31.5%；初盘→即时主胜 +0.31pp（升 15 / 降 5 / 平 10 家）</li><li>500 亚盘 11 家主盘：-0.25→-0.25，主队盘口覆盖率 47.1%→47.8%（力度 +0.70pp）</li><li>500 大小球 14 家主盘 2.5→2.5，大球等效概率 49.1%→50.7%（+1.65pp）</li><li>泊松拟合（欧指+大小球）：主队期望 1.45 球、客队 1.25 球，总进球期望 2.70；模型胜平负 41.8/25.7/32.6%</li><li>北单官方 200 即时 SP 去水：胜 49.2%、平 35.2%、负 15.7%（官方最新即时）；首选与市场最热一致</li><li>往期同盘口（让球 +0）886 场：胜 39.5% / 平 27.7% / 负 32.8%（背景参照，不改方向）</li></ul></div>
+      <div class="block"><span class="lbl">防守点</span><ul><li>首选与次选只差 13.9 个百分点，按规则用双选覆盖</li><li>未达单选门槛，需双选</li></ul></div>
+      <div class="block"><span class="lbl">建议</span><ul><li>胜平负双选「胜+平」共 2 注；双选成本翻倍，命中腿 SP 需 ≥3.08</li><li>胜负过关单选「负」1 注，SP 1.81；两玩法合计 3 注</li></ul></div>
+      <div class="block"><span class="lbl">推翻条件</span>开赛前 500 主胜去水概率反向变动 ≥2.0pp（当前 40.8%）；官方 200 即时 SP 使让球方向市场最热易主；大小球主盘脱离 2.5（变动 0.25 球以上）</div>
+      
+    </div>
+  </div>
+</div>
+<div class="match" id="m10">
+  <div class="mhead">
+    <span class="no">10</span>
+    <span class="vs">奥林匹亚科斯 vs 雅典AEK</span>
+    <span class="lg">希腊超 · 让球 +0 / 过关 -0.5</span>
+    <span class="kick">2026-12-24 01:55:00</span>
+  </div>
+  <div class="mbody">
+    <div class="concl">胜平负（让球 +0）首选「胜」58.78%，次选「平」23.01%；单选 1 注。胜负过关（让球 -0.5）首选「胜」62.4%。</div>
+    <div style="margin:4px 0 8px">胜平负推荐：<span class='tag t-main'>胜（SP 1.72）</span> <span class="small">（1 注，单选）</span></div>
+    <div class='block small'>本期正式预测（12:41 落盘，对照用、本页不改动）：200 既有：胜+负（胜 56.1%）；270 既有：胜（胜 76.9%）</div>
+    <div class="grid">
+      <div class='box'><b>市场面（500 赔率 + 北单官方）</b><div class='block'>欧指 30 家去水：<b>主胜 49.5% / 平 26.4% / 客胜 24.1%</b>；初盘 44.0/27.9/28.1%，主胜迁移 +5.47pp（升 26 / 降 0 / 平 4 家，离散度 1.6pp）</div><div class='block'>亚盘 13 家：主盘 <b>-0.25 → -0.5</b>，主队盘口覆盖率 52.0% → 51.1%（力度 +2.16pp）</div><div class='block'>大小球 15 家：主盘 <b>2.5 → 2.5</b>，大球等效概率 50.9%（+1.95pp）</div><div class='block'>北单 200（让球 +0）官方即时 SP：胜 1.72 / 平 4.29 / 负 5.29 → 去水 57.9/23.2/18.8%<span class='small'>（官方最新即时）</span></div><div class='block'>北单 270（让球 -0.5）官方即时 SP：胜 1.64 / 负 2.53 → 去水 60.7/39.3%</div></div>
+      <div class='box'><b>泊松模型（500 欧指 + 大小球拟合，作校验）</b><div class='block'>期望进球：主 1.60 / 客 1.05 / 总 2.65；模型胜平负：50.1/24.9/24.9%</div><div class='block'>模型 200 让球胜平负：50.1/24.9/24.9%；模型 270：胜 50.1% / 负 49.9%</div><div class='block'>最可能比分：1:1 11.9%、1:0 11.3%、2:1 9.5%、2:0 9.0%</div></div>
+      <div class='box'><b>三路方向性计分（200 让球胜平负）</b><table><tr><th>因子</th><th>加减分</th><th>说明</th></tr><tr><td>欧指迁移</td><td>胜 +2 / 负 −2</td><td class='l'>主胜概率初盘→即时 +5.47pp（26 家升 / 0 家降）</td></tr><tr><td>亚盘迁移</td><td>胜 +2 / 负 −2</td><td class='l'>盘口力度变化 +2.16pp（-0.25→-0.5）</td></tr><tr><td>模型背离</td><td>胜 −2</td><td class='l'>泊松模型比市场低 -7.8pp</td></tr><tr><td>模型背离</td><td>负 +2</td><td class='l'>泊松模型比市场高 +6.1pp</td></tr></table><div class='block'>池分：胜 +2.0 / 平 +0.0 / 负 -2.0；最终概率：胜 58.8% / 平 23.0% / 负 18.2%</div></div>
+      <div class='box'><b>胜负过关（270）</b><div class='block'>让球 -0.5；市场去水 胜 60.7% / 负 39.3%；最终 胜 62.4% / 负 37.6%</div><ul><li>欧指迁移：胜 +2 / 负 −2</li><li>亚盘迁移：胜 +2 / 负 −2</li><li>模型背离：负 +2</li></ul></div>
+      <div class='box'><b>往期同盘口基线（背景参照，不改方向）</b><ul><li>200 同盘口（+0）886 场：胜 39.5% / 平 27.7% / 负 32.8%</li><li>270 同盘口（-0.5）773 场：胜 47.2% / 负 52.8%</li><li>200 全样本 3420 场：胜 43.1% / 平 24.4% / 负 32.5%</li><li>270 足球全样本 1888 场：胜 50.7% / 负 49.3%</li></ul></div>
+      <div class='box'><b>扩展玩法参考（非主力档，前两选项）</b><div class='small'>半全场按官方代码：3=胜 / 1=平 / 0=负（如 3-3 即半场胜、全场胜）；总进球 7+ 为七球及以上。</div><ul><li><b>上下盘单双</b>（210）：「上单」31.9%；「下双」26.9% <span class='small'>[500 平均赔率]</span></li><li><b>总进球</b>（230）：「3」21.8%；「4」18.4% <span class='small'>[500 平均赔率]</span></li><li><b>半全场</b>（240）：「3-3」28.7%；「1-3」16.9% <span class='small'>[500 平均赔率]</span></li><li><b>比分</b>（250）：「1:1」25.2%；「0:0」16.9% <span class='small'>[北单官方即时]</span></li></ul></div>
+    </div>
+    <div class="box" style="margin-top:10px">
+      <b>逐场研判</b>
+      <div class="block"><span class="lbl">依据</span><ul><li>500 欧指 30 家去水：主胜 49.5%、平 26.4%、客胜 24.1%；初盘→即时主胜 +5.47pp（升 26 / 降 0 / 平 4 家）</li><li>500 亚盘 13 家主盘：-0.25→-0.5，主队盘口覆盖率 52.0%→51.1%（力度 +2.16pp）</li><li>500 大小球 15 家主盘 2.5→2.5，大球等效概率 49.0%→50.9%（+1.95pp）</li><li>泊松拟合（欧指+大小球）：主队期望 1.60 球、客队 1.05 球，总进球期望 2.65；模型胜平负 50.1/24.9/24.9%</li><li>北单官方 200 即时 SP 去水：胜 57.9%、平 23.2%、负 18.8%（官方最新即时）；首选与市场最热一致</li><li>往期同盘口（让球 +0）886 场：胜 39.5% / 平 27.7% / 负 32.8%（背景参照，不改方向）</li></ul></div>
+      <div class="block"><span class="lbl">防守点</span><ul><li>胜负过关模型与市场偏离 -10.5pp</li></ul></div>
+      <div class="block"><span class="lbl">建议</span><ul><li>胜平负单选「胜」1 注；单选打平线＝该腿 SP 需 ≥1.54</li><li>胜负过关单选「胜」1 注，SP 1.64；两玩法合计 2 注</li></ul></div>
+      <div class="block"><span class="lbl">推翻条件</span>开赛前 500 主胜去水概率反向变动 ≥2.0pp（当前 49.5%）；官方 200 即时 SP 使让球方向市场最热易主；大小球主盘脱离 2.5（变动 0.25 球以上）</div>
+      
+    </div>
+  </div>
+</div>
+<div class="match" id="m11">
+  <div class="mhead">
+    <span class="no">11</span>
+    <span class="vs">波尔蒂芒斯 vs 洛罗萨卢西塔尼亚</span>
+    <span class="lg">葡甲 · 让球 +0 / 过关 -0.5</span>
+    <span class="kick">2026-12-24 01:55:00</span>
+  </div>
+  <div class="mbody">
+    <div class="concl">胜平负（让球 +0）首选「负」45.41%，次选「胜」28.32%；双选 2 注。胜负过关（让球 -0.5）首选「负」69.2%。</div>
+    <div style="margin:4px 0 8px">胜平负推荐：<span class='tag t-main'>负（SP 2.14）</span><span class='tag t-sec'>胜（SP 3.6）</span> <span class="small">（2 注，双选）</span></div>
+    <div class='block small'>本期正式预测（12:41 落盘，对照用、本页不改动）：200 既有：负+平（负 50.4%）；270 既有：负（负 63.1%）</div>
+    <div class="grid">
+      <div class='box'><b>市场面（500 赔率 + 北单官方）</b><div class='block'>欧指 30 家去水：<b>主胜 40.4% / 平 29.3% / 客胜 30.3%</b>；初盘 39.9/29.2/30.9%，主胜迁移 +0.56pp（升 6 / 降 0 / 平 24 家，离散度 0.6pp）</div><div class='block'>亚盘 11 家：主盘 <b>-0.25 → -0.25</b>，主队盘口覆盖率 47.4% → 47.4%（力度 +0.02pp）</div><div class='block'>大小球 10 家：主盘 <b>2.5 → 2.25</b>，大球等效概率 51.1%（+4.02pp）</div><div class='block'>北单 200（让球 +0）官方即时 SP：胜 3.6 / 平 3.88 / 负 2.14 → 去水 27.7/25.7/46.6%<span class='small'>（官方最新即时）</span></div><div class='block'>北单 270（让球 -0.5）官方即时 SP：胜 3.29 / 负 1.43 → 去水 30.3/69.7%</div></div>
+      <div class='box'><b>泊松模型（500 欧指 + 大小球拟合，作校验）</b><div class='block'>期望进球：主 1.20 / 客 1.00 / 总 2.20；模型胜平负：40.6/28.9/30.5%</div><div class='block'>模型 200 让球胜平负：40.6/28.9/30.5%；模型 270：胜 40.6% / 负 59.5%</div><div class='block'>最可能比分：1:0 13.3%、1:1 13.3%、0:0 11.1%、0:1 11.1%</div></div>
+      <div class='box'><b>三路方向性计分（200 让球胜平负）</b><table><tr><th>因子</th><th>加减分</th><th>说明</th></tr><tr><td>大小球水平</td><td>平 +1</td><td class='l'>期望总进球偏低（2.20 球）</td></tr><tr><td>模型背离</td><td>胜 +2</td><td class='l'>泊松模型比市场高 +12.8pp</td></tr><tr><td>模型背离</td><td>平 +1</td><td class='l'>泊松模型比市场高 +3.2pp</td></tr><tr><td>模型背离</td><td>负 −2</td><td class='l'>泊松模型比市场低 -16.1pp</td></tr></table><div class='block'>池分：胜 +2.0 / 平 +2.0 / 负 -2.0；最终概率：胜 28.3% / 平 26.3% / 负 45.4%</div></div>
+      <div class='box'><b>胜负过关（270）</b><div class='block'>让球 -0.5；市场去水 胜 30.3% / 负 69.7%；最终 胜 30.8% / 负 69.2%</div><ul><li>模型背离：胜 +2</li></ul></div>
+      <div class='box'><b>往期同盘口基线（背景参照，不改方向）</b><ul><li>200 同盘口（+0）886 场：胜 39.5% / 平 27.7% / 负 32.8%</li><li>270 同盘口（-0.5）773 场：胜 47.2% / 负 52.8%</li><li>200 全样本 3420 场：胜 43.1% / 平 24.4% / 负 32.5%</li><li>270 足球全样本 1888 场：胜 50.7% / 负 49.3%</li></ul></div>
+      <div class='box'><b>扩展玩法参考（非主力档，前两选项）</b><div class='small'>半全场按官方代码：3=胜 / 1=平 / 0=负（如 3-3 即半场胜、全场胜）；总进球 7+ 为七球及以上。</div><ul><li><b>上下盘单双</b>（210）：「下双」35.1%；「上单」27.8% <span class='small'>[500 平均赔率]</span></li><li><b>总进球</b>（230）：「3」21.1%；「2」20.2% <span class='small'>[500 平均赔率]</span></li><li><b>半全场</b>（240）：「3-3」16.9%；「1-1」15.4% <span class='small'>[500 平均赔率]</span></li><li><b>比分</b>（250）：「1:1」30.8%；「1:2」13.5% <span class='small'>[北单官方即时]</span></li></ul></div>
+    </div>
+    <div class="box" style="margin-top:10px">
+      <b>逐场研判</b>
+      <div class="block"><span class="lbl">依据</span><ul><li>500 欧指 30 家去水：主胜 40.4%、平 29.3%、客胜 30.3%；初盘→即时主胜 +0.56pp（升 6 / 降 0 / 平 24 家）</li><li>500 亚盘 11 家主盘：-0.25→-0.25，主队盘口覆盖率 47.4%→47.4%（力度 +0.02pp）</li><li>500 大小球 10 家主盘 2.5→2.25，大球等效概率 47.1%→51.1%（+4.02pp）</li><li>泊松拟合（欧指+大小球）：主队期望 1.20 球、客队 1.00 球，总进球期望 2.20；模型胜平负 40.6/28.9/30.5%</li><li>北单官方 200 即时 SP 去水：胜 27.7%、平 25.7%、负 46.6%（官方最新即时）；首选与市场最热一致</li><li>往期同盘口（让球 +0）886 场：胜 39.5% / 平 27.7% / 负 32.8%（背景参照，不改方向）</li></ul></div>
+      <div class="block"><span class="lbl">防守点</span><ul><li>未达单选门槛，需双选</li><li>平局概率 26.3%，未进主推组合，列防守点</li><li>胜负过关模型与市场偏离 +10.3pp</li></ul></div>
+      <div class="block"><span class="lbl">建议</span><ul><li>胜平负双选「负+胜」共 2 注；双选成本翻倍，命中腿 SP 需 ≥3.08</li><li>胜负过关单选「负」1 注，SP 1.43；两玩法合计 3 注</li></ul></div>
+      <div class="block"><span class="lbl">推翻条件</span>开赛前 500 主胜去水概率反向变动 ≥2.0pp（当前 40.4%）；官方 200 即时 SP 使让球方向市场最热易主；大小球主盘脱离 2.25（变动 0.25 球以上）</div>
+      
+    </div>
+  </div>
+</div>
+<div class="match" id="m12">
+  <div class="mhead">
+    <span class="no">12</span>
+    <span class="vs">阿布罗斯 vs 因弗内斯</span>
+    <span class="lg">苏冠 · 让球 +1 / 过关 +0.5</span>
+    <span class="kick">2026-12-24 03:25:00</span>
+  </div>
+  <div class="mbody">
+    <div class="concl">胜平负（让球 +1）首选「胜」48.17%，次选「平」27.86%；双选 2 注。胜负过关（让球 +0.5）两路接近（负 52.1%），观望。</div>
+    <div style="margin:4px 0 8px">胜平负推荐：<span class='tag t-main'>胜（SP 2.13）</span><span class='tag t-sec'>平（SP 3.51）</span> <span class="small">（2 注，双选）</span></div>
+    <div class='block small'>本期正式预测（12:41 落盘，对照用、本页不改动）：200 既有：胜+平（胜 49.8%）；270 既有：胜（胜 83.0%）</div>
+    <div class="grid">
+      <div class='box'><b>市场面（500 赔率 + 北单官方）</b><div class='block'>欧指 30 家去水：<b>主胜 22.9% / 平 25.3% / 客胜 51.9%</b>；初盘 21.3/25.3/53.4%，主胜迁移 +1.57pp（升 22 / 降 5 / 平 3 家，离散度 0.9pp）</div><div class='block'>亚盘 12 家：主盘 <b>0.75 → 0.75</b>，主队盘口覆盖率 48.8% → 52.2%（力度 +3.48pp）</div><div class='block'>大小球 13 家：主盘 <b>2.5 → 2.5</b>，大球等效概率 52.6%（+2.83pp）</div><div class='block'>北单 200（让球 +1）官方即时 SP：胜 2.13 / 平 3.51 / 负 4.03 → 去水 46.8/28.4/24.8%<span class='small'>（官方最新即时）</span></div><div class='block'>北单 270（让球 +0.5）官方即时 SP：胜 2.16 / 负 1.85 → 去水 46.1/53.9%</div></div>
+      <div class='box'><b>泊松模型（500 欧指 + 大小球拟合，作校验）</b><div class='block'>期望进球：主 1.05 / 客 1.70 / 总 2.75；模型胜平负：23.4/24.0/52.6%</div><div class='block'>模型 200 让球胜平负：47.4/23.9/28.7%；模型 270：胜 47.4% / 负 52.6%</div><div class='block'>最可能比分：1:1 11.4%、0:1 10.9%、1:2 9.7%、0:2 9.2%</div></div>
+      <div class='box'><b>三路方向性计分（200 让球胜平负）</b><table><tr><th>因子</th><th>加减分</th><th>说明</th></tr><tr><td>欧指迁移</td><td>胜 +1 / 负 −1</td><td class='l'>主胜概率变化 +1.57pp</td></tr><tr><td>亚盘迁移</td><td>胜 +2 / 负 −2</td><td class='l'>盘口力度变化 +3.48pp（0.75→0.75）</td></tr><tr><td>模型背离</td><td>平 −1</td><td class='l'>泊松模型比市场低 -4.5pp</td></tr><tr><td>模型背离</td><td>负 +1</td><td class='l'>泊松模型比市场高 +3.9pp</td></tr></table><div class='block'>池分：胜 +3.0 / 平 -1.0 / 负 -2.0；最终概率：胜 48.2% / 平 27.9% / 负 24.0%</div></div>
+      <div class='box'><b>胜负过关（270）</b><div class='block'>让球 +0.5；市场去水 胜 46.1% / 负 53.9%；最终 胜 47.9% / 负 52.1%</div><ul><li>欧指迁移：胜 +1 / 负 −1</li><li>亚盘迁移：胜 +2 / 负 −2</li></ul><div class='block' style='color:#991b1b'><b>两路概率接近，按规则观望、不单选。</b></div></div>
+      <div class='box'><b>往期同盘口基线（背景参照，不改方向）</b><ul><li>200 同盘口（+1）142 场：胜 47.2% / 平 23.9% / 负 28.9%</li><li>270 同盘口（+0.5）407 场：胜 55.3% / 负 44.7%</li><li>200 全样本 3420 场：胜 43.1% / 平 24.4% / 负 32.5%</li><li>270 足球全样本 1888 场：胜 50.7% / 负 49.3%</li></ul></div>
+      <div class='box'><b>扩展玩法参考（非主力档，前两选项）</b><div class='small'>半全场按官方代码：3=胜 / 1=平 / 0=负（如 3-3 即半场胜、全场胜）；总进球 7+ 为七球及以上。</div><ul><li><b>上下盘单双</b>（210）：「上单」39.8%；「上双」28.2% <span class='small'>[500 平均赔率]</span></li><li><b>总进球</b>（230）：「3」20.5%；「1」16.4% <span class='small'>[500 平均赔率]</span></li><li><b>半全场</b>（240）：「1-0」20.4%；「0-0」20.4% <span class='small'>[500 平均赔率]</span></li><li><b>比分</b>（250）：「1:1」19.2%；「2:2」13.8% <span class='small'>[北单官方即时]</span></li></ul></div>
+    </div>
+    <div class="box" style="margin-top:10px">
+      <b>逐场研判</b>
+      <div class="block"><span class="lbl">依据</span><ul><li>500 欧指 30 家去水：主胜 22.9%、平 25.3%、客胜 51.9%；初盘→即时主胜 +1.57pp（升 22 / 降 5 / 平 3 家）</li><li>500 亚盘 12 家主盘：0.75→0.75，主队盘口覆盖率 48.8%→52.2%（力度 +3.48pp）</li><li>500 大小球 13 家主盘 2.5→2.5，大球等效概率 49.8%→52.6%（+2.83pp）</li><li>泊松拟合（欧指+大小球）：主队期望 1.05 球、客队 1.70 球，总进球期望 2.75；模型胜平负 23.4/24.0/52.6%</li><li>北单官方 200 即时 SP 去水：胜 46.8%、平 28.4%、负 24.8%（官方最新即时）；首选与市场最热一致</li><li>往期同盘口（让球 +1）142 场：胜 47.2% / 平 23.9% / 负 28.9%（背景参照，不改方向）</li></ul></div>
+      <div class="block"><span class="lbl">防守点</span><ul><li>未达单选门槛，需双选</li><li>胜负过关两路接近（47.9/52.1%），不建议单选</li></ul></div>
+      <div class="block"><span class="lbl">建议</span><ul><li>胜平负双选「胜+平」共 2 注；双选成本翻倍，命中腿 SP 需 ≥3.08</li><li>胜负过关观望，不单选</li></ul></div>
+      <div class="block"><span class="lbl">推翻条件</span>开赛前 500 主胜去水概率反向变动 ≥2.0pp（当前 22.9%）；官方 200 即时 SP 使让球方向市场最热易主；大小球主盘脱离 2.5（变动 0.25 球以上）</div>
+      
+    </div>
+  </div>
+</div>
+<div class="match" id="m13">
+  <div class="mhead">
+    <span class="no">13</span>
+    <span class="vs">艾尔联 vs 格里诺克摩顿</span>
+    <span class="lg">苏冠 · 让球 -1 / 过关 -0.5</span>
+    <span class="kick">2026-12-24 03:40:00</span>
+  </div>
+  <div class="mbody">
+    <div class="concl">胜平负（让球 -1）首选「负」40.36%，次选「平」30.93%；双选 2 注。胜负过关（让球 -0.5）首选「胜」61.7%。</div>
+    <div style="margin:4px 0 8px">胜平负推荐：<span class='tag t-main'>负（SP 2.46）</span><span class='tag t-sec'>平（SP 3.21）</span> <span class="small">（2 注，双选）</span></div>
+    <div class='block small'>本期正式预测（12:41 落盘，对照用、本页不改动）：200 既有：胜+平（胜 41.4%）；270 既有：胜（胜 99.7%）</div>
+    <div class="grid">
+      <div class='box'><b>市场面（500 赔率 + 北单官方）</b><div class='block'>欧指 30 家去水：<b>主胜 55.7% / 平 24.5% / 客胜 19.8%</b>；初盘 55.6/24.6/19.7%，主胜迁移 +0.03pp（升 3 / 降 3 / 平 24 家，离散度 0.9pp）</div><div class='block'>亚盘 12 家：主盘 <b>-0.75 → -0.75</b>，主队盘口覆盖率 51.7% → 51.7%（力度 +0.09pp）</div><div class='block'>大小球 14 家：主盘 <b>2.5 → 2.5</b>，大球等效概率 52.2%（+0.20pp）</div><div class='block'>北单 200（让球 -1）官方即时 SP：胜 3.52 / 平 3.21 / 负 2.46 → 去水 28.3/31.1/40.6%<span class='small'>（官方最新即时）</span></div><div class='block'>北单 270（让球 -0.5）官方即时 SP：胜 1.6 / 负 2.64 → 去水 62.3/37.7%</div></div>
+      <div class='box'><b>泊松模型（500 欧指 + 大小球拟合，作校验）</b><div class='block'>期望进球：主 1.75 / 客 0.95 / 总 2.70；模型胜平负：56.2/23.5/20.3%</div><div class='block'>模型 200 让球胜平负：31.6/24.6/43.8%；模型 270：胜 56.2% / 负 43.8%</div><div class='block'>最可能比分：1:0 11.8%、1:1 11.2%、2:0 10.3%、2:1 9.8%</div></div>
+      <div class='box'><b>三路方向性计分（200 让球胜平负）</b><table><tr><th>因子</th><th>加减分</th><th>说明</th></tr><tr><td>模型背离</td><td>胜 +1</td><td class='l'>泊松模型比市场高 +3.2pp</td></tr><tr><td>模型背离</td><td>平 −2</td><td class='l'>泊松模型比市场低 -6.4pp</td></tr><tr><td>模型背离</td><td>负 +1</td><td class='l'>泊松模型比市场高 +3.2pp</td></tr><tr><td>爆冷指数</td><td>平 +3 / 对家 +1.5</td><td class='l'>市场最热集中度偏低（低于 42%）；平局隐含偏高（≥27%）</td></tr></table><div class='block'>池分：胜 +2.5 / 平 +1.0 / 负 +1.0；最终概率：胜 28.7% / 平 30.9% / 负 40.4%</div></div>
+      <div class='box'><b>胜负过关（270）</b><div class='block'>让球 -0.5；市场去水 胜 62.3% / 负 37.7%；最终 胜 61.7% / 负 38.3%</div><ul><li>模型背离：负 +2</li></ul></div>
+      <div class='box'><b>往期同盘口基线（背景参照，不改方向）</b><ul><li>200 同盘口（-1）353 场：胜 35.1% / 平 25.2% / 负 39.7%</li><li>270 同盘口（-0.5）773 场：胜 47.2% / 负 52.8%</li><li>200 全样本 3420 场：胜 43.1% / 平 24.4% / 负 32.5%</li><li>270 足球全样本 1888 场：胜 50.7% / 负 49.3%</li></ul></div>
+      <div class='box'><b>扩展玩法参考（非主力档，前两选项）</b><div class='small'>半全场按官方代码：3=胜 / 1=平 / 0=负（如 3-3 即半场胜、全场胜）；总进球 7+ 为七球及以上。</div><ul><li><b>上下盘单双</b>（210）：「上单」36.4%；「下双」23.6% <span class='small'>[500 平均赔率]</span></li><li><b>总进球</b>（230）：「2」21.9%；「3」21.1% <span class='small'>[500 平均赔率]</span></li><li><b>半全场</b>（240）：「3-3」29.5%；「1-3」18.8% <span class='small'>[500 平均赔率]</span></li><li><b>比分</b>（250）：「1:1」17.5%；「2:1」11.6% <span class='small'>[北单官方即时]</span></li></ul></div>
+    </div>
+    <div class="box" style="margin-top:10px">
+      <b>逐场研判</b>
+      <div class="block"><span class="lbl">依据</span><ul><li>500 欧指 30 家去水：主胜 55.7%、平 24.5%、客胜 19.8%；初盘→即时主胜 +0.03pp（升 3 / 降 3 / 平 24 家）</li><li>500 亚盘 12 家主盘：-0.75→-0.75，主队盘口覆盖率 51.7%→51.7%（力度 +0.09pp）</li><li>500 大小球 14 家主盘 2.5→2.5，大球等效概率 52.0%→52.2%（+0.20pp）</li><li>泊松拟合（欧指+大小球）：主队期望 1.75 球、客队 0.95 球，总进球期望 2.70；模型胜平负 56.2/23.5/20.3%</li><li>北单官方 200 即时 SP 去水：胜 28.3%、平 31.1%、负 40.6%（官方最新即时）；首选与市场最热一致</li><li>往期同盘口（让球 -1）353 场：胜 35.1% / 平 25.2% / 负 39.7%（背景参照，不改方向）</li></ul></div>
+      <div class="block"><span class="lbl">防守点</span><ul><li>爆冷指数 3：市场最热集中度偏低（低于 42%）、平局隐含偏高（≥27%）</li><li>首选与次选只差 9.4 个百分点，按规则用双选覆盖</li><li>未达单选门槛，需双选</li><li>胜负过关模型与市场偏离 -6.0pp</li></ul></div>
+      <div class="block"><span class="lbl">建议</span><ul><li>胜平负双选「负+平」共 2 注；双选成本翻倍，命中腿 SP 需 ≥3.08</li><li>胜负过关单选「胜」1 注，SP 1.6；两玩法合计 3 注</li></ul></div>
+      <div class="block"><span class="lbl">推翻条件</span>开赛前 500 主胜去水概率反向变动 ≥2.0pp（当前 55.7%）；官方 200 即时 SP 使让球方向市场最热易主；大小球主盘脱离 2.5（变动 0.25 球以上）</div>
+      
+    </div>
+  </div>
+</div>
+<div class="match" id="m14">
+  <div class="mhead">
+    <span class="no">14</span>
+    <span class="vs">通德拉 vs 本菲卡B队</span>
+    <span class="lg">葡甲 · 让球 +0 / 过关 -0.5</span>
+    <span class="kick">2026-12-24 04:10:00</span>
+  </div>
+  <div class="mbody">
+    <div class="concl">胜平负（让球 +0）首选「胜」43.04%，次选「负」32.19%；双选 2 注。胜负过关（让球 -0.5）首选「负」59.2%。</div>
+    <div style="margin:4px 0 8px">胜平负推荐：<span class='tag t-main'>胜（SP 2.37）</span><span class='tag t-sec'>负（SP 3.02）</span> <span class="small">（2 注，双选）</span></div>
+    <div class='block small'>本期正式预测（12:41 落盘，对照用、本页不改动）：200 既有：胜+负（胜 42.1%）；270 既有：负（负 53.4%）</div>
+    <div class="grid">
+      <div class='box'><b>市场面（500 赔率 + 北单官方）</b><div class='block'>欧指 30 家去水：<b>主胜 47.4% / 平 26.2% / 客胜 26.4%</b>；初盘 47.6/26.1/26.2%，主胜迁移 -0.27pp（升 4 / 降 5 / 平 21 家，离散度 1.2pp）</div><div class='block'>亚盘 11 家：主盘 <b>-0.5 → -0.5</b>，主队盘口覆盖率 49.4% → 48.8%（力度 -0.55pp）</div><div class='block'>大小球 14 家：主盘 <b>2.5 → 2.5</b>，大球等效概率 52.3%（-0.13pp）</div><div class='block'>北单 200（让球 +0）官方即时 SP：胜 2.37 / 平 4.02 / 负 3.02 → 去水 42.1/24.8/33.1%<span class='small'>（官方最新即时）</span></div><div class='block'>北单 270（让球 -0.5）官方即时 SP：胜 2.48 / 负 1.67 → 去水 40.2/59.8%</div></div>
+      <div class='box'><b>泊松模型（500 欧指 + 大小球拟合，作校验）</b><div class='block'>期望进球：主 1.60 / 客 1.15 / 总 2.75；模型胜平负：47.8/24.8/27.4%</div><div class='block'>模型 200 让球胜平负：47.8/24.8/27.4%；模型 270：胜 47.8% / 负 52.2%</div><div class='block'>最可能比分：1:1 11.8%、1:0 10.2%、2:1 9.4%、2:0 8.2%</div></div>
+      <div class='box'><b>三路方向性计分（200 让球胜平负）</b><table><tr><th>因子</th><th>加减分</th><th>说明</th></tr><tr><td>模型背离</td><td>胜 +2</td><td class='l'>泊松模型比市场高 +5.7pp</td></tr><tr><td>模型背离</td><td>负 −2</td><td class='l'>泊松模型比市场低 -5.7pp</td></tr></table><div class='block'>池分：胜 +2.0 / 平 +0.0 / 负 -2.0；最终概率：胜 43.0% / 平 24.8% / 负 32.2%</div></div>
+      <div class='box'><b>胜负过关（270）</b><div class='block'>让球 -0.5；市场去水 胜 40.2% / 负 59.8%；最终 胜 40.8% / 负 59.2%</div><ul><li>模型背离：胜 +2</li></ul></div>
+      <div class='box'><b>往期同盘口基线（背景参照，不改方向）</b><ul><li>200 同盘口（+0）886 场：胜 39.5% / 平 27.7% / 负 32.8%</li><li>270 同盘口（-0.5）773 场：胜 47.2% / 负 52.8%</li><li>200 全样本 3420 场：胜 43.1% / 平 24.4% / 负 32.5%</li><li>270 足球全样本 1888 场：胜 50.7% / 负 49.3%</li></ul></div>
+      <div class='box'><b>扩展玩法参考（非主力档，前两选项）</b><div class='small'>半全场按官方代码：3=胜 / 1=平 / 0=负（如 3-3 即半场胜、全场胜）；总进球 7+ 为七球及以上。</div><ul><li><b>上下盘单双</b>（210）：「下双」30.4%；「上单」26.0% <span class='small'>[500 平均赔率]</span></li><li><b>总进球</b>（230）：「3」21.8%；「2」18.4% <span class='small'>[500 平均赔率]</span></li><li><b>半全场</b>（240）：「3-3」20.8%；「0-0」15.8% <span class='small'>[500 平均赔率]</span></li><li><b>比分</b>（250）：「1:1」13.0%；「0:0」10.9% <span class='small'>[北单官方即时]</span></li></ul></div>
+    </div>
+    <div class="box" style="margin-top:10px">
+      <b>逐场研判</b>
+      <div class="block"><span class="lbl">依据</span><ul><li>500 欧指 30 家去水：主胜 47.4%、平 26.2%、客胜 26.4%；初盘→即时主胜 -0.27pp（升 4 / 降 5 / 平 21 家）</li><li>500 亚盘 11 家主盘：-0.5→-0.5，主队盘口覆盖率 49.4%→48.8%（力度 -0.55pp）</li><li>500 大小球 14 家主盘 2.5→2.5，大球等效概率 52.4%→52.3%（-0.13pp）</li><li>泊松拟合（欧指+大小球）：主队期望 1.60 球、客队 1.15 球，总进球期望 2.75；模型胜平负 47.8/24.8/27.4%</li><li>北单官方 200 即时 SP 去水：胜 42.1%、平 24.8%、负 33.1%（官方最新即时）；首选与市场最热一致</li><li>往期同盘口（让球 +0）886 场：胜 39.5% / 平 27.7% / 负 32.8%（背景参照，不改方向）</li></ul></div>
+      <div class="block"><span class="lbl">防守点</span><ul><li>首选与次选只差 10.8 个百分点，按规则用双选覆盖</li><li>未达单选门槛，需双选</li><li>胜负过关模型与市场偏离 +7.6pp</li></ul></div>
+      <div class="block"><span class="lbl">建议</span><ul><li>胜平负双选「胜+负」共 2 注；双选成本翻倍，命中腿 SP 需 ≥3.08</li><li>胜负过关单选「负」1 注，SP 1.67；两玩法合计 3 注</li></ul></div>
+      <div class="block"><span class="lbl">推翻条件</span>开赛前 500 主胜去水概率反向变动 ≥2.0pp（当前 47.4%）；官方 200 即时 SP 使让球方向市场最热易主；大小球主盘脱离 2.5（变动 0.25 球以上）</div>
+      
+    </div>
+  </div>
+</div>
+
+  
+<div class="card">
+  <h2>胜负过关 · 冰球 11 场（仅有官方 SP，无 500 指数、无往期样本）</h2>
+  <div class="sub">500 彩票网不为冰球提供单场指数页，往期冰球样本 23 场不足 50 场，按规则不套用往期频率；
+    这里只按官方即时 SP 去水最热列参考，<b>不纳入深度逐场分析，不建议作为主战场</b>。</div>
+  <div class="scroll"><table>
+    <tr><th>场次</th><th>联赛</th><th>对阵</th><th>让球</th><th>官方 SP 胜/负</th><th>去水概率</th><th>参考最热</th></tr>
+    <tr><td>15</td><td class='l'>美职冰</td><td class='l'>坦帕湾闪电 vs 圣路易斯蓝调</td><td>-1.5</td><td>2.45 / 1.68</td><td>40.7% / 59.3%</td><td><span class='tag t-gray'>负</span> 59.3%</td></tr><tr><td>16</td><td class='l'>美职冰</td><td class='l'>纽约岛人 vs 波士顿棕熊</td><td>+0.5</td><td>1.72 / 2.37</td><td>57.9% / 42.1%</td><td><span class='tag t-gray'>胜</span> 57.9%</td></tr><tr><td>17</td><td class='l'>美职冰</td><td class='l'>纽约游骑兵 vs 新泽西魔鬼</td><td>+0.5</td><td>1.97 / 2.02</td><td>50.6% / 49.4%</td><td><span class='tag t-gray'>胜</span> 50.6%</td></tr><tr><td>18</td><td class='l'>美职冰</td><td class='l'>匹兹堡企鹅 vs 布法罗军刀</td><td>+0.5</td><td>2.02 / 1.97</td><td>49.4% / 50.6%</td><td><span class='tag t-gray'>负</span> 50.6%</td></tr><tr><td>19</td><td class='l'>美职冰</td><td class='l'>哥伦布蓝衣 vs 蒙特利尔加拿大人</td><td>+0.5</td><td>1.81 / 2.22</td><td>55.1% / 44.9%</td><td><span class='tag t-gray'>胜</span> 55.1%</td></tr><tr><td>20</td><td class='l'>美职冰</td><td class='l'>底特律红翼 vs 多伦多枫叶</td><td>-0.5</td><td>1.62 / 2.6</td><td>61.6% / 38.4%</td><td><span class='tag t-gray'>胜</span> 61.6%</td></tr><tr><td>21</td><td class='l'>美职冰</td><td class='l'>纳什维尔掠夺者 vs 温尼伯喷气机</td><td>-0.5</td><td>1.98 / 2.01</td><td>50.4% / 49.6%</td><td><span class='tag t-gray'>胜</span> 50.4%</td></tr><tr><td>22</td><td class='l'>美职冰</td><td class='l'>达拉斯星 vs 卡尔加里火焰</td><td>-1.5</td><td>2.21 / 1.82</td><td>45.2% / 54.8%</td><td><span class='tag t-gray'>负</span> 54.8%</td></tr><tr><td>23</td><td class='l'>美职冰</td><td class='l'>明尼苏达狂野 vs 洛杉矶国王</td><td>-0.5</td><td>1.51 / 2.94</td><td>66.1% / 33.9%</td><td><span class='tag t-gray'>胜</span> 66.1%</td></tr><tr><td>24</td><td class='l'>美职冰</td><td class='l'>阿纳海姆小鸭 vs 维加斯黄金骑士</td><td>+0.5</td><td>1.45 / 3.21</td><td>68.9% / 31.1%</td><td><span class='tag t-gray'>胜</span> 68.9%</td></tr><tr><td>25</td><td class='l'>美职冰</td><td class='l'>西雅图海怪 vs 圣何塞鲨鱼</td><td>+0.5</td><td>1.49 / 3.0</td><td>66.8% / 33.2%</td><td><span class='tag t-gray'>胜</span> 66.8%</td></tr>
+  </table></div>
+</div>
+
+  <div class="foot">
+<div class="foot">
+  数据来源：500 彩票网（北单列表、胜负过关列表、210/230/240 平均赔率页、单场欧指/亚盘/大小球）＋ 北京体彩网官方即时 SP 只读复核。<br>
+  本页是独立分析层，不改动任何既有预测、冻结、台账文件；北单 SP 随投注量浮动，赛前所见 SP 不作为最终派彩价，实际奖金按开奖 SP × 返奖率 65%。<br>
+  理性购彩，量力而行；未满十八周岁不得购买彩票。
+</div></div>
+</div>
+</body>
+</html>
