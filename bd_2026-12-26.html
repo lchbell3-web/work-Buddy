@@ -1,0 +1,142 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>北单历史预测（按玩法分类） · 2026-12-26</title><style>
+  .portal-nav{background:linear-gradient(135deg,#0b2a4a,#1e4a7a);color:#fff;padding:0 16px;
+    position:sticky;top:0;z-index:99;display:flex;align-items:center;justify-content:center;gap:4px;flex-wrap:wrap;min-height:50px;
+    font-family:"Microsoft YaHei","PingFang SC",sans-serif;box-shadow:0 2px 10px rgba(11,42,74,.25);}
+  .portal-nav .bn{font-weight:700;margin-right:14px;font-size:15px;letter-spacing:.4px;}
+  .portal-nav a{color:#dbe7f5;text-decoration:none;padding:7px 15px;border-radius:8px;font-size:13px;font-weight:600;}
+  .portal-nav a:hover{background:rgba(255,255,255,.15);color:#fff;}
+  .portal-nav a.on{background:linear-gradient(135deg,#e53935,#d32f2f);color:#fff;}
+  @media(max-width:720px){.portal-nav{padding:6px 8px;gap:3px;min-height:auto;}
+    .portal-nav .bn{width:100%;margin-right:0;font-size:14px;}
+    .portal-nav a{padding:6px 10px;font-size:12.5px;}}
+
+*{box-sizing:border-box}
+body{font-family:"Microsoft YaHei","PingFang SC",sans-serif;margin:0;background:#eef1f6;color:#1f2937;line-height:1.55;}
+.container{max-width:1280px;margin:0 auto;padding:16px 18px 44px;}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:15px 18px;margin:13px 0;box-shadow:0 1px 3px rgba(16,42,84,.05);}
+h1{font-size:21px;margin:0 0 6px;color:#0b2a4a;}
+h2{font-size:16px;margin:0;color:#0b2a4a;display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
+.sub{color:#6b7280;font-size:12.5px;margin:6px 0 10px;}
+a{color:#1d4ed8;text-decoration:none;} a:hover{text-decoration:underline;}
+.top{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:10px;font-size:12.5px;}
+select{font-size:13px;padding:5px 9px;border:1px solid #cbd5e1;border-radius:6px;background:#fff;color:#123a63;}
+.pill{display:inline-block;padding:3px 10px;border-radius:14px;font-size:12px;border:1px solid #cbd5e1;color:#334155;background:#fff;cursor:pointer;}
+.pill:hover{background:#eef6ff;}
+.pill.on{background:#0b2a4a;color:#fff;border-color:#0b2a4a;font-weight:600;}
+.day-links{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:8px;}
+table{width:100%;border-collapse:collapse;font-size:12.5px;margin:6px 0;}
+th,td{border:1px solid #e5e9f0;padding:5px 7px;text-align:center;vertical-align:middle;}
+th{background:#f3f6fb;color:#123a63;font-weight:600;}
+td.l{text-align:left;} tbody tr:nth-child(even){background:#fafbfd;}
+tr.cancel-row{background:#f1f5f9 !important;color:#94a3b8;}
+tr.cancel-row td{color:#94a3b8;}
+tr.jump-row td{background:#eef6ff;font-weight:600;}
+.ok{color:#0e7c5a;font-weight:700;} .no{color:#b91c1c;font-weight:700;} .mid{color:#a16207;font-weight:700;} .wait{color:#94a3b8;}
+.badge{display:inline-block;border-radius:5px;padding:1px 7px;font-size:11px;font-weight:600;line-height:1.5;}
+.b-ok{background:#e6f6f0;color:#0e7c5a;} .b-no{background:#fdecec;color:#b91c1c;} .b-gray{background:#e2e8f0;color:#64748b;}
+.b-leg{background:#eef2ff;color:#3730a3;}
+.tag{display:inline-block;border:1px solid #dde4ee;border-radius:5px;padding:0 5px;font-size:11px;color:#475569;background:#f8fafc;margin-left:4px;}
+.pick-main{font-size:14px;font-weight:700;color:#0b2a4a;}
+.pick-legs{font-size:11.5px;color:#475569;margin-top:2px;}
+.muted{font-size:11px;color:#64748b;}
+.stat-strip{display:flex;gap:10px;flex-wrap:wrap;margin:9px 0 4px;}
+.stat-box{flex:1;min-width:160px;border:1px solid #e5e9f0;border-radius:8px;padding:8px 12px;background:#f8fafc;}
+.stat-box div{font-size:12px;color:#475569;} .stat-box b{font-size:18px;color:#0b2a4a;margin-right:4px;}
+.play-card{scroll-margin-top:125px;}
+.play-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;border-left:4px solid #e53935;padding-left:10px;margin-bottom:6px;}
+.play-desc{font-size:12.5px;color:#475569;background:#f8fafc;border:1px solid #edf2f7;border-radius:7px;padding:6px 10px;margin:6px 0;}
+.notice{background:#fff8e6;border:1px solid #f0c674;border-radius:8px;padding:8px 12px;font-size:12.5px;color:#7c4a03;margin:8px 0;}
+.scroll{overflow-x:auto;}
+.clickable{cursor:pointer;} .clickable:hover td{background:#eaf3ff;}
+@media(max-width:700px){table{font-size:11px;} th,td{padding:3px 4px;} .container{padding:10px 7px 28px;} .stat-box{min-width:130px;}}
+</style><script>
+function filterPlay(pid) {
+  var cards = document.querySelectorAll('.play-card');
+  for (var i = 0; i < cards.length; i++) {
+    var c = cards[i];
+    c.style.display = (pid === 'all' || c.getAttribute('data-pid') === pid) ? '' : 'none';
+  }
+  var btns = document.querySelectorAll('.play-filter');
+  for (var j = 0; j < btns.length; j++) {
+    var b = btns[j];
+    b.className = 'pill play-filter' + ((b.getAttribute('data-pid') === pid) ? ' on' : '');
+  }
+  filterStatus(document.getElementById('stateSel').value);
+  var target = (pid === 'all') ? document.getElementById('firstPlayCard') : document.getElementById('play' + pid);
+  if (target) {
+    var bar = document.getElementById('filterBar');
+    var offset = bar ? (bar.offsetHeight + 56) : 120;
+    window.scrollTo({top: target.getBoundingClientRect().top + window.pageYOffset - offset, behavior: 'auto'});
+  }
+}
+function jumpPlay(pid) { filterPlay(pid); }
+function showAllAtSummary() {
+  filterPlay('all');
+  var el = document.getElementById('summarySection');
+  if (el) { window.scrollTo({top: el.getBoundingClientRect().top + window.pageYOffset - 120, behavior: 'auto'}); }
+}
+function filterStatus(mode) {
+  var cards = document.querySelectorAll('.play-card');
+  for (var i = 0; i < cards.length; i++) {
+    var c = cards[i];
+    var rows = c.querySelectorAll('tbody tr.row-item');
+    var shown = 0;
+    for (var j = 0; j < rows.length; j++) {
+      var st = rows[j].getAttribute('data-state');
+      var ok = true;
+      if (mode === 'hit_any') ok = (st === 'hit_any');
+      else if (mode === 'miss_any') ok = (st === 'miss_any');
+      else if (mode === 'miss_leg1') ok = (st === 'hit_any_leg1miss' || st === 'miss_any');
+      else if (mode === 'cancel') ok = (st === 'cancel');
+      else if (mode === 'valid') ok = (st !== 'cancel');
+      if (ok) { rows[j].style.display = ''; shown++; }
+      else { rows[j].style.display = 'none'; }
+    }
+    var cnt = c.querySelector('.shown-cnt');
+    if (cnt) cnt.textContent = shown;
+  }
+}
+</script></head><body><div class="portal-nav"><span class="bn">🎱 彩票预测门户</span><a href="ma.html" class="">逐场分析</a><a href="wuwei.html" class="">五维分析</a><a href="wuwei_history.html" class="">五维历史</a><a href="jc_daily.html" class="">分析日报</a><a href="daily_today.html" class="">今日预测</a><a href="bd.html" class="">北单</a><a href="bd_history.html" class="on">北单历史</a><a href="sfc.html" class="">传统足彩</a><a href="sfc_daily.html" class="">足彩日报</a><a href="daily.html" class="">日报</a><a href="weekly.html" class="">周报</a></div>
+<div class="container">
+<div class="top">
+  <a href="bd.html">← 北单今日预测</a>｜<a href="bd_review.html">上期逐场复盘</a>｜<a href="bd_play_models.html">各玩法独立模型页</a>
+  <span>📅 开奖日期：<select onchange="location.href=this.value"><option value="bd_history.html">📅 默认（最近有开奖）</option><option value="bd_2026-12-29.html">📅 2026-12-29</option><option value="bd_2026-12-28.html">📅 2026-12-28</option><option value="bd_2026-12-27.html">📅 2026-12-27</option><option value="bd_2026-12-26.html" selected>📅 2026-12-26</option><option value="bd_2026-12-24.html">📅 2026-12-24</option><option value="bd_2026-12-23.html">📅 2026-12-23</option><option value="bd_2026-12-22.html">📅 2026-12-22</option><option value="bd_2026-12-21.html">📅 2026-12-21</option><option value="bd_2026-12-20.html">📅 2026-12-20</option><option value="bd_2026-12-19.html">📅 2026-12-19</option><option value="bd_2026-12-18.html">📅 2026-12-18</option><option value="bd_2026-12-17.html">📅 2026-12-17</option><option value="bd_2026-12-16.html">📅 2026-12-16</option><option value="bd_2026-12-15.html">📅 2026-12-15</option><option value="bd_2026-12-14.html">📅 2026-12-14</option><option value="bd_2026-12-13.html">📅 2026-12-13</option><option value="bd_2026-12-12.html">📅 2026-12-12</option><option value="bd_2026-12-11.html">📅 2026-12-11</option><option value="bd_2026-12-10.html">📅 2026-12-10</option><option value="bd_2026-12-09.html">📅 2026-12-09</option><option value="bd_2026-12-08.html">📅 2026-12-08</option><option value="bd_2026-12-07.html">📅 2026-12-07</option><option value="bd_2026-12-06.html">📅 2026-12-06</option><option value="bd_2026-12-05.html">📅 2026-12-05</option><option value="bd_2026-12-04.html">📅 2026-12-04</option><option value="bd_2026-12-03.html">📅 2026-12-03</option><option value="bd_2026-12-02.html">📅 2026-12-02</option><option value="bd_2026-12-01.html">📅 2026-12-01</option><option value="bd_2026-11-30.html">📅 2026-11-30</option><option value="bd_2026-11-29.html">📅 2026-11-29</option><option value="bd_2026-11-28.html">📅 2026-11-28</option><option value="bd_2026-11-27.html">📅 2026-11-27</option><option value="bd_2026-11-26.html">📅 2026-11-26</option><option value="bd_2026-11-25.html">📅 2026-11-25</option><option value="bd_2026-11-24.html">📅 2026-11-24</option><option value="bd_2026-11-23.html">📅 2026-11-23</option><option value="bd_2026-11-22.html">📅 2026-11-22</option><option value="bd_2026-11-21.html">📅 2026-11-21</option><option value="bd_2026-11-20.html">📅 2026-11-20</option><option value="bd_2026-11-13.html">📅 2026-11-13</option><option value="bd_2026-11-12.html">📅 2026-11-12</option><option value="bd_2026-11-11.html">📅 2026-11-11</option><option value="bd_2026-11-10.html">📅 2026-11-10</option></select></span>
+</div>
+<div class="day-links"><span style="font-size:12px;color:#64748b">最近日期快捷切换：</span><a class="pill" href="bd_2026-12-29.html">12-29</a><a class="pill" href="bd_2026-12-28.html">12-28</a><a class="pill" href="bd_2026-12-27.html">12-27</a><a class="pill on" href="bd_2026-12-26.html">12-26</a><a class="pill" href="bd_2026-12-24.html">12-24</a><a class="pill" href="bd_2026-12-23.html">12-23</a><a class="pill" href="bd_2026-12-22.html">12-22</a></div>
+
+<div class="card" style="margin-top:12px">
+  <h1>北单历史预测复盘 · 2026-12-26</h1>
+  <div class="sub">已按玩法分开归类，不再七种玩法混排。预测展示当时留档原样（不改历史）；赛果以官方开奖为准。
+  「第一腿」＝只押主推的命中率，「覆盖」＝所选全部腿任意中一腿（务必结合平均选腿数看，腿多自然覆盖高）。</div>
+</div>
+
+<div class="notice" id="filterBar" style="position:sticky;top:50px;z-index:50;background:#ffffff;border-color:#cbd5e1;box-shadow:0 2px 8px rgba(0,0,0,.06);padding:8px 12px;margin-bottom:0">
+  <div style="margin-bottom:6px"><b>查看玩法：</b><button type="button" class="pill play-filter on" data-pid="all" onclick="filterPlay('all')">全部玩法（分区展示）</button><button type="button" class="pill play-filter" data-pid="200" onclick="filterPlay('200')">让球胜平负（0）</button><button type="button" class="pill play-filter" data-pid="270" onclick="filterPlay('270')">胜负过关（0）</button><button type="button" class="pill play-filter" data-pid="210" onclick="filterPlay('210')">上下盘单双数（0）</button><button type="button" class="pill play-filter" data-pid="230" onclick="filterPlay('230')">总进球数（0）</button><button type="button" class="pill play-filter" data-pid="240" onclick="filterPlay('240')">半全场胜平负（0）</button><button type="button" class="pill play-filter" data-pid="250" onclick="filterPlay('250')">单场比分（0）</button><button type="button" class="pill play-filter" data-pid="260" onclick="filterPlay('260')">下半场比分（0）</button><span style="float:right;font-size:12px"><a href="javascript:showAllAtSummary()">↓ 跳到各玩法汇总分析表</a></span></div>
+  <div style="white-space:nowrap"><b>按命中结果筛：</b>
+  <select id="stateSel" onchange="filterStatus(this.value)">
+    <option value="all">全部留档（取消退款灰显）</option>
+    <option value="valid">只看有效开奖场次</option>
+    <option value="miss_any">只看所选腿全未中</option>
+    <option value="miss_leg1">只看第一腿未中（含靠备选腿中）</option>
+    <option value="hit_any">只看所选腿命中</option>
+    <option value="cancel">只看取消退款场</option>
+  </select><span style="margin-left:12px;font-size:12px;color:#64748b">点上面玩法按钮会直接跳到对应玩法明细；筛选栏吸顶，往下翻看其他玩法时也可随时切换</span></div>
+</div>
+
+<div id="firstPlayCard"></div>
+
+<div id="summarySection"></div>
+<div class="card"><h2>当日各玩法分类总览（含「官方开了几场 → 我们留了几场」对照）</h2>
+<div class="sub">「官方当天开奖」＝官方赛果库里开赛日期落在这天、且非取消退款的有效开奖场数。若「我们预测留档」小于「官方当天开奖」，
+说明差在比赛还在售的那刻未入选或规则主动不出票（详见比分、下半场比分卡片内说明）；若两者相等，就是当天官方本身只开了这么多场。
+点击任意一行可直接跳到该玩法专区并只看该玩法。</div>
+<div class="scroll"><table><thead><tr><th>玩法</th><th>官方当天开奖</th><th>我们预测留档</th><th>留档/官方比</th>
+<th>第一腿命中</th><th>所选腿覆盖命中</th><th>平均选腿</th><th>单选回报附注</th></tr></thead><tbody></tbody></table></div></div>
+<div class="card"><h2>分玩法近期与累计表现（全部为官方开奖口径）</h2>
+<div class="sub">近期窗口优先：先看近 7 个归档日（2026-12-22 至 2026-12-29），再看全部归档期（2026-11-10 至 2026-12-29）作背景。
+覆盖命中对应的选腿数见上方各玩法说明；样本不足 50 场的玩法不要外推。</div>
+<div class="scroll"><table><thead><tr><th rowspan="2">玩法</th>
+<th colspan="2">近 7 个归档日</th><th colspan="2">全部归档期累计</th><th rowspan="2">累计单选回报附注</th></tr>
+<tr><th>第一腿</th><th>覆盖</th><th>第一腿</th><th>覆盖</th></tr></thead>
+<tbody><tr><td class="l"><b>让球胜平负</b></td><td>5/21<br><b>23.8%</b></td><td>13/21<br><b>61.9%</b></td><td>712/1798<br><b>39.6%</b></td><td>1068/1798<br><b>59.4%</b></td><td class="ok">+2.3%</td></tr><tr><td class="l"><b>胜负过关</b></td><td>25/48<br><b>52.1%</b></td><td>25/48<br><b>52.1%</b></td><td>1169/2235<br><b>52.3%</b></td><td>1172/2235<br><b>52.4%</b></td><td class="ok">+0.2%</td></tr><tr><td class="l"><b>上下盘单双数</b></td><td>6/21<br><b>28.6%</b></td><td>15/21<br><b>71.4%</b></td><td>461/1716<br><b>26.9%</b></td><td>923/1716<br><b>53.8%</b></td><td class="ok">+14.6%</td></tr><tr><td class="l"><b>总进球数</b></td><td>5/21<br><b>23.8%</b></td><td>12/21<br><b>57.1%</b></td><td>343/1788<br><b>19.2%</b></td><td>935/1788<br><b>52.3%</b></td><td class="ok">+8.8%</td></tr><tr><td class="l"><b>半全场胜平负</b></td><td>4/21<br><b>19.0%</b></td><td>16/21<br><b>76.2%</b></td><td>394/1789<br><b>22.0%</b></td><td>1003/1789<br><b>56.1%</b></td><td class="ok">+6.4%</td></tr><tr><td class="l"><b>单场比分</b></td><td>1/15<br><b>6.7%</b></td><td>5/15<br><b>33.3%</b></td><td>136/1391<br><b>9.8%</b></td><td>488/1391<br><b>35.1%</b></td><td class="ok">+6.8%</td></tr><tr><td class="l"><b>下半场比分</b></td><td>0/1<br><b>0.0%</b></td><td>1/1<br><b>100.0%</b></td><td>0/2<br><b>0.0%</b></td><td>1/2<br><b>50.0%</b></td><td class="">—</td></tr></tbody></table></div></div>
+</div></body></html>
